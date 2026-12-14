@@ -1,73 +1,38 @@
-# Welcome to your Lovable project
+# Arabi Lingo
 
-## Project info
+A free English course for Arabic speakers that runs in the browser.
 
-**URL**: https://lovable.dev/projects/168d88f5-3723-473f-b12c-f94612f60415
+Live: https://tarek-ragab-abdelal.github.io/arabi-lingo-ai/
 
-## How can I edit this code?
+- **16 lessons in 4 levels**, from the alphabet and numbers to directions, travel and business meetings. Each lesson lists English words or phrases next to their Arabic meaning, with a Latin-letter pronunciation hint and example sentences, and ends with a short quiz.
+- **9 graded reading passages** with an Arabic translation you can hide, and comprehension questions with explanations.
+- **Every word and passage can be read aloud** with the browser's own speech engine (Web Speech API), so there are no audio files to host.
+- **Progress stays on the device** in `localStorage`. No account, no backend.
 
-There are several ways of editing your application.
+The interface is right to left Arabic. English text is isolated in its own left to right boxes so punctuation stays where it belongs.
 
-**Use Lovable**
+## Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/168d88f5-3723-473f-b12c-f94612f60415) and start prompting.
+React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui (Radix), React Router. Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Run it
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm ci
+npm run dev        # http://localhost:8080
 ```
 
-**Edit a file directly in GitHub**
+Build for the Pages path:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```sh
+BASE_URL=/arabi-lingo-ai/ npm run build
+```
 
-**Use GitHub Codespaces**
+## Where things live
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/168d88f5-3723-473f-b12c-f94612f60415) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- `src/data/lessons/` and `src/data/training/`: all course content, one file per lesson
+- `src/data/levels.ts`: level names and descriptions
+- `src/pages/`: home, lesson list, lesson, quiz, training list, training passage
+- `src/components/WordPair.tsx`: the English and Arabic pair used across the app
+- `src/hooks/useSpeech.ts`: read-aloud, one voice at a time
+- `src/lib/progress.ts`: saving and reading quiz scores
