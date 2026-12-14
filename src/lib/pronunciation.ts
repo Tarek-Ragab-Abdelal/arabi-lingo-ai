@@ -58,7 +58,9 @@ function displayWords(target: string) {
     .replace(/\([^)]*\)/g, " ")
     .split(/\s+/)
     .filter(Boolean)
-    .map((text) => ({ text, norm: normalizeWords(text) }));
+    .map((text) => ({ text, norm: normalizeWords(text) }))
+    // separators like "/" are shown in the phrase but never spoken
+    .filter((w) => w.norm.length > 0);
 }
 
 /** Longest common subsequence over normalised words: which target words were heard, in order */

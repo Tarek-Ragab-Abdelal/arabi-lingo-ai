@@ -5,7 +5,8 @@ import { Fragment } from "react";
  * Each English run, with its own punctuation, is isolated left to right so
  * the question mark stays with the English and the Arabic ؟ stays at the end.
  */
-const LATIN_RUN = /[A-Za-z][A-Za-z0-9 '’,.!?:;-]*[A-Za-z0-9.!?]|[A-Za-z]/g;
+// _ counts as English so fill-the-gap blanks stay inside their sentence
+const LATIN_RUN = /[A-Za-z_][A-Za-z0-9_ '’,.!?:;-]*[A-Za-z0-9_.!?]|[A-Za-z]/g;
 
 export const MixedText = ({ text }: { text: string }) => {
   const parts: (string | { en: string })[] = [];
