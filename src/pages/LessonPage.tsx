@@ -6,9 +6,52 @@ import { AudioPlayer } from "@/components/AudioPlayer";
 import { WordPair } from "@/components/WordPair";
 import { PageIntro } from "@/components/PageIntro";
 import NotFound from "./NotFound";
+import { LessonItem } from "@/types/lesson";
+import { MicButton, PronunciationFeedback, usePronunciation } from "@/components/Pronunciation";
+import { isPronounceable } from "@/lib/pronunciation";
 import { readLessonProgress } from "@/lib/progress";
 import { count, itemsLabel, questionsWord } from "@/lib/arabic";
 import { MixedText } from "@/components/MixedText";
+
+/** One notebook line: the pair, listen, say it, and the correction under it */
+const LessonItemRow = ({ item, index }: { item: LessonItem; index: number }) => {
+  const canSay = isPronounceable(item.english);
+  const p = usePronunciation(item.english);
+  const showFeedback = p.listening || p.error || p.result;
+
+  return (
+    <li className="border-b border-rule px-4 py-4 last:border-b-0 sm:px-6 sm:py-5">
+      <div className="flex items-start gap-3 sm:gap-4">
+        <span className="tabular w-6 shrink-0 pt-1 text-sm text-muted-foreground">{index + 1}</span>
+        <WordPair english={item.english} arabic={item.arabic} transliteration={item.transliteration} size="lg" className="flex-1" />
+        <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
+          <AudioPlayer text={item.english} id={`word-${index}`} />
+          {canSay && p.supported && (
+            <MicButton listening={p.listening} onClick={p.check} label={`انطق: ${item.english}`} />
+          )}
+        </div>
+      </div>
+
+      {showFeedback && (
+        <div className="mt-3 flex gap-3 sm:gap-4">
+          <span className="w-6 shrink-0" aria-hidden />
+          <PronunciationFeedback result={p.result} error={p.error} listening={p.listening} className="flex-1" />
+        </div>
+      )}
+
+      {item.exampleSentence && (
+        <div className="mt-4 flex items-start gap-3 sm:gap-4">
+          <span className="w-6 shrink-0" aria-hidden />
+          <div className="flex-1 rounded-lg bg-background px-4 py-3">
+            <p className="mb-2 text-[13px] text-muted-foreground">مثال</p>
+            <WordPair english={item.exampleSentence.en} arabic={item.exampleSentence.ar} size="sm" />
+          </div>
+          <AudioPlayer text={item.exampleSentence.en} id={`example-${index}`} />
+        </div>
+      )}
+    </li>
+  );
+};
 
 const LessonPage = () => {
   const { lessonId } = useParams();
@@ -43,34 +86,11 @@ const LessonPage = () => {
       <section aria-label="كلمات الدرس" className="overflow-hidden rounded-2xl border bg-card">
         <div className="flex items-center justify-between border-b border-rule px-4 py-3 text-[13px] text-muted-foreground sm:px-6">
           <span>{itemsLabel(lesson.items)}</span>
-          <span>اضغط زر الصوت لتسمع النطق</span>
+          <span className="hidden sm:inline">استمع إلى الكلمة، ثم انطقها ليصحّحك التطبيق</span>
         </div>
         <ol>
           {lesson.items.map((item, index) => (
-            <li key={`${item.english}-${index}`} className="border-b border-rule px-4 py-4 last:border-b-0 sm:px-6 sm:py-5">
-              <div className="flex items-start gap-3 sm:gap-4">
-                <span className="tabular w-6 shrink-0 pt-1 text-sm text-muted-foreground">{index + 1}</span>
-                <WordPair
-                  english={item.english}
-                  arabic={item.arabic}
-                  transliteration={item.transliteration}
-                  size="lg"
-                  className="flex-1"
-                />
-                <AudioPlayer text={item.english} id={`word-${index}`} />
-              </div>
-
-              {item.exampleSentence && (
-                <div className="mt-4 flex items-start gap-3 sm:gap-4">
-                  <span className="w-6 shrink-0" aria-hidden />
-                  <div className="flex-1 rounded-lg bg-background px-4 py-3">
-                    <p className="mb-2 text-[13px] text-muted-foreground">مثال</p>
-                    <WordPair english={item.exampleSentence.en} arabic={item.exampleSentence.ar} size="sm" />
-                  </div>
-                  <AudioPlayer text={item.exampleSentence.en} id={`example-${index}`} />
-                </div>
-              )}
-            </li>
+            <LessonItemRow key={`${item.english}-${index}`} item={item} index={index} />
           ))}
         </ol>
       </section>

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Languages, Volume2, HardDrive } from "lucide-react";
+import { ArrowLeft, Languages, Mic, HardDrive } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AudioPlayer } from "@/components/AudioPlayer";
 import { WordPair } from "@/components/WordPair";
@@ -57,9 +57,9 @@ const features = [
     desc: "الكلمة الإنجليزية وترجمتها في سطر واحد، مع طريقة نطقها بحروف لاتينية، ومثال في جملة حين يلزم.",
   },
   {
-    icon: Volume2,
-    title: "اسمع النطق بضغطة",
-    desc: "كل كلمة وكل نص يُقرأ بصوت المتصفح بلهجة أمريكية وسرعة أهدأ قليلاً من المعتاد، دون تحميل أي ملفات.",
+    icon: Mic,
+    title: "استمع ثم انطق",
+    desc: "كل كلمة وكل نص يُقرأ بصوت المتصفح بلهجة أمريكية هادئة. انطق العبارة بعدها، ويضع التطبيق خطاً أحمر تحت الكلمات التي تحتاج إلى إعادة.",
   },
   {
     icon: HardDrive,
@@ -83,7 +83,7 @@ const WelcomePage = () => {
             كورس إنجليزي للناطقين بالعربية، من الحروف إلى الاجتماعات
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-[1.8] text-ink-secondary">
-            {count(lessonCount, lessonsWord)} تسمع فيها نطق كل كلمة وتختبر نفسك في آخرها، و{count(textCount, textsWord)}{" "}
+            {count(lessonCount, lessonsWord)} تسمع فيها نطق كل كلمة وتنطقها ليصحّحك التطبيق، و{count(textCount, textsWord)}{" "}
             قراءة متدرجة بأسئلة فهم. مجاني ويعمل في المتصفح.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

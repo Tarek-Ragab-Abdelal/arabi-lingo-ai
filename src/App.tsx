@@ -12,6 +12,8 @@ import OnboardingDialog from "./components/OnboardingDialog";
 import SiteHeader from "./components/SiteHeader";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import TabBar from "./components/TabBar";
+import PronunciationPage from "./pages/PronunciationPage";
 import { useUserProfile } from "./hooks/useUserProfile";
 
 // Base path from the build environment (/arabi-lingo-ai/ on GitHub Pages)
@@ -36,11 +38,15 @@ const AppContent = () => {
             <Route path="/training/:paragraphId" element={<TrainingExercisePage />} />
             <Route path="/lesson/:lessonId" element={<LessonPage />} />
             <Route path="/quiz/:lessonId" element={<QuizPage />} />
+            <Route path="/pronunciation" element={<PronunciationPage />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
-        <Footer />
+        <div className="pb-28 lg:pb-0">
+          <Footer />
+        </div>
+        <TabBar />
       </div>
       {!profile && <OnboardingDialog onComplete={saveProfile} />}
     </BrowserRouter>

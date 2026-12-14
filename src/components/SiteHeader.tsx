@@ -5,6 +5,7 @@ import { useUserProfile } from "@/hooks/useUserProfile";
 const links = [
   { to: "/lessons", label: "الدروس" },
   { to: "/training", label: "التدريب" },
+  { to: "/pronunciation", label: "النطق" },
 ];
 
 /** Quiet top bar shared by every page */
@@ -23,7 +24,7 @@ const SiteHeader = () => {
           <span className="text-[17px] font-medium">عربي لينجو</span>
         </Link>
 
-        <nav className="flex items-center gap-1" aria-label="الأقسام">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="الأقسام">
           {links.map(({ to, label }) => (
             <NavLink
               key={to}
@@ -41,7 +42,7 @@ const SiteHeader = () => {
         </nav>
 
         {profile?.name && (
-          <span className="ms-auto hidden max-w-[12rem] truncate text-sm text-muted-foreground sm:block">
+          <span className="ms-auto max-w-[12rem] truncate text-sm text-muted-foreground">
             <bdi>{profile.name}</bdi>
           </span>
         )}
