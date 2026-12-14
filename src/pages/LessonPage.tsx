@@ -7,7 +7,8 @@ import { WordPair } from "@/components/WordPair";
 import { PageIntro } from "@/components/PageIntro";
 import NotFound from "./NotFound";
 import { readLessonProgress } from "@/lib/progress";
-import { count, questionsWord, wordsWord } from "@/lib/arabic";
+import { count, itemsLabel, questionsWord } from "@/lib/arabic";
+import { MixedText } from "@/components/MixedText";
 
 const LessonPage = () => {
   const { lessonId } = useParams();
@@ -34,14 +35,14 @@ const LessonPage = () => {
           </>
         }
         title={lesson.titleAr}
-        description={lesson.descriptionAr}
+        description={<MixedText text={lesson.descriptionAr} />}
         titleEn={lesson.titleEn}
       />
 
       {/* The notebook page */}
       <section aria-label="كلمات الدرس" className="overflow-hidden rounded-2xl border bg-card">
         <div className="flex items-center justify-between border-b border-rule px-4 py-3 text-[13px] text-muted-foreground sm:px-6">
-          <span>{count(lesson.items.length, wordsWord)}</span>
+          <span>{itemsLabel(lesson.items)}</span>
           <span>اضغط زر الصوت لتسمع النطق</span>
         </div>
         <ol>

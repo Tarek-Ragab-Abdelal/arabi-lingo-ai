@@ -16,3 +16,10 @@ export const textsWord = { one: "نص واحد", two: "نصان", few: "نصوص
 export const questionsWord = { one: "سؤال واحد", two: "سؤالان", few: "أسئلة", many: "سؤالاً" };
 export const wordsWord = { one: "كلمة واحدة", two: "كلمتان", few: "كلمات", many: "كلمة" };
 export const levelsWord = { one: "مستوى واحد", two: "مستويان", few: "مستويات", many: "مستوى" };
+export const phrasesWord = { one: "عبارة واحدة", two: "عبارتان", few: "عبارات", many: "عبارة" };
+
+/** "10 عبارات" for a lesson made mostly of phrases, "26 كلمة" for single words */
+export function itemsLabel(items: { english: string }[]) {
+  const phrases = items.filter((i) => i.english.trim().includes(" ")).length;
+  return count(items.length, phrases > items.length / 2 ? phrasesWord : wordsWord);
+}

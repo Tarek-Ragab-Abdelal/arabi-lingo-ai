@@ -63,7 +63,7 @@ const LessonsPage = () => {
                     titleEn={lesson.titleEn}
                     category={lesson.category}
                     descriptionAr={lesson.descriptionAr}
-                    itemCount={lesson.items.length}
+                    items={lesson.items}
                     completed={Boolean(p)}
                     score={p?.quizScore}
                   />

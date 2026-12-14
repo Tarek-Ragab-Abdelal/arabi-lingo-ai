@@ -8,6 +8,7 @@ import { GradeMark } from "@/components/GradeMark";
 import NotFound from "./NotFound";
 import { percent, saveLessonScore } from "@/lib/progress";
 import { cn } from "@/lib/utils";
+import { MixedText } from "@/components/MixedText";
 
 const PASS_MARK = 70;
 
@@ -127,7 +128,7 @@ const QuizPage = () => {
 
       <section className="mt-8 rounded-2xl border bg-card p-6 sm:p-8" aria-live="polite">
         <h1 className="text-[22px] leading-snug sm:text-2xl">
-          <bdi>{quiz.questionAr}</bdi>
+          <MixedText text={quiz.questionAr} />
         </h1>
 
         <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -169,7 +170,7 @@ const QuizPage = () => {
             {selected && selected === quiz.correctAnswer && <span className="text-success">إجابة صحيحة</span>}
             {selected && selected !== quiz.correctAnswer && (
               <span className="text-pen">
-                الإجابة الصحيحة: <bdi>{quiz.correctAnswer}</bdi>
+                الإجابة الصحيحة: <MixedText text={quiz.correctAnswer} />
               </span>
             )}
           </p>

@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { count, wordsWord } from "@/lib/arabic";
+import { MixedText } from "@/components/MixedText";
+import { itemsLabel } from "@/lib/arabic";
 
 interface LessonCardProps {
   id: string;
@@ -10,7 +11,7 @@ interface LessonCardProps {
   titleEn: string;
   category: string;
   descriptionAr: string;
-  itemCount: number;
+  items: { english: string }[];
   completed?: boolean;
   score?: number;
 }
@@ -23,7 +24,7 @@ export const LessonCard = ({
   titleEn,
   category,
   descriptionAr,
-  itemCount,
+  items,
   completed = false,
   score,
 }: LessonCardProps) => (
@@ -45,7 +46,7 @@ export const LessonCard = ({
           {typeof score === "number" ? <bdi dir="ltr" className="tabular">{Math.min(100, Math.round(score))}%</bdi> : "مكتمل"}
         </span>
       ) : (
-        <span>{count(itemCount, wordsWord)}</span>
+        <span>{itemsLabel(items)}</span>
       )}
     </div>
 
@@ -53,6 +54,8 @@ export const LessonCard = ({
     <p dir="ltr" lang="en" className="mt-0.5 text-right text-sm text-muted-foreground">
       {titleEn}
     </p>
-    <p className="mt-3 line-clamp-2 text-[15px] leading-7 text-ink-secondary">{descriptionAr}</p>
+    <p className="mt-3 line-clamp-2 text-[15px] leading-7 text-ink-secondary">
+      <MixedText text={descriptionAr} />
+    </p>
   </Link>
 );

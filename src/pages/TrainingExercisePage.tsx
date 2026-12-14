@@ -11,6 +11,7 @@ import { useSpeech } from "@/hooks/useSpeech";
 import { percent, saveTrainingScore } from "@/lib/progress";
 import { count, questionsWord } from "@/lib/arabic";
 import { cn } from "@/lib/utils";
+import { MixedText } from "@/components/MixedText";
 
 type Mode = "read" | "quiz" | "results";
 
@@ -102,7 +103,9 @@ const TrainingExercisePage = () => {
                     <X className="mt-1 h-[18px] w-[18px] shrink-0 text-pen" strokeWidth={1.5} aria-label="خاطئة" />
                   )}
                   <div className="min-w-0 flex-1">
-                    <p className="font-medium">{quiz.questionAr}</p>
+                    <p className="font-medium">
+                      <MixedText text={quiz.questionAr} />
+                    </p>
                     <p dir="ltr" lang="en" className="text-right text-sm text-muted-foreground">
                       {quiz.questionEn}
                     </p>
@@ -122,7 +125,11 @@ const TrainingExercisePage = () => {
                         </div>
                       )}
                     </dl>
-                    {quiz.explanation && <p className="mt-3 text-sm text-ink-secondary">{quiz.explanation}</p>}
+                    {quiz.explanation && (
+                      <p className="mt-3 text-sm text-ink-secondary">
+                        <MixedText text={quiz.explanation} />
+                      </p>
+                    )}
                   </div>
                 </li>
               );
@@ -162,7 +169,9 @@ const TrainingExercisePage = () => {
         </div>
 
         <section className="mt-8 rounded-2xl border bg-card p-6 sm:p-8">
-          <h1 className="text-[22px] leading-snug sm:text-2xl">{quiz.questionAr}</h1>
+          <h1 className="text-[22px] leading-snug sm:text-2xl">
+            <MixedText text={quiz.questionAr} />
+          </h1>
           <p dir="ltr" lang="en" className="mt-1 text-right text-muted-foreground">
             {quiz.questionEn}
           </p>

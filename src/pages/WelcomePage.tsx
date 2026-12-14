@@ -6,7 +6,7 @@ import { WordPair } from "@/components/WordPair";
 import { allLessons, greetingsLesson } from "@/data/lessons";
 import { allTrainingParagraphs } from "@/data/training";
 import { lessonLevels } from "@/data/levels";
-import { count, lessonsWord, levelsWord, questionsWord, textsWord, wordsWord } from "@/lib/arabic";
+import { count, itemsLabel, lessonsWord, levelsWord, questionsWord, textsWord } from "@/lib/arabic";
 
 const lessonCount = allLessons.length;
 const levelCount = new Set(allLessons.map((l) => l.level)).size;
@@ -43,7 +43,7 @@ const NotebookPreview = () => (
         ))}
       </ul>
       <div className="flex items-center justify-between border-t border-rule bg-background/60 px-5 py-3 text-[13px] text-muted-foreground sm:px-6">
-        <span>{count(greetingsLesson.items.length, wordsWord)}</span>
+        <span>{itemsLabel(greetingsLesson.items)}</span>
         <span>اختبار من {count(greetingsLesson.quizzes?.length ?? 0, questionsWord)}</span>
       </div>
     </figure>

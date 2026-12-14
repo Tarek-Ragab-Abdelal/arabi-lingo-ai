@@ -1,6 +1,6 @@
-# Arabi Lingo
+# Arabi Lingo AI
 
-A free English course for Arabic speakers that runs in the browser.
+A free English course for Arabic speakers that runs in the browser. Despite the name, there is no AI or chat in it: the lessons are fixed content shipped with the app, read aloud by the browser.
 
 Live: https://tarek-ragab-abdelal.github.io/arabi-lingo-ai/
 
