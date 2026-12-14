@@ -8,7 +8,7 @@ import { BackLink, PageIntro } from "@/components/PageIntro";
 import { GradeMark } from "@/components/GradeMark";
 import NotFound from "./NotFound";
 import { useSpeech } from "@/hooks/useSpeech";
-import { percent, saveTrainingScore } from "@/lib/progress";
+import { percent, saveTrainingScore, shuffledOptions } from "@/lib/progress";
 import { count, questionsWord } from "@/lib/arabic";
 import { cn } from "@/lib/utils";
 import { MixedText } from "@/components/MixedText";
@@ -177,7 +177,7 @@ const TrainingExercisePage = () => {
           </p>
 
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2" role="radiogroup" aria-label="الإجابات">
-            {quiz.options.map((option) => {
+            {shuffledOptions(`${paragraphId}-${quiz.id}`, quiz.options).map((option) => {
               const isSelected = selected === option;
               return (
                 <button

@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const restaurantLesson: Lesson = {
+  id: "restaurant",
+  titleAr: "في المطعم",
+  titleEn: "At the Restaurant",
+  category: "محادثة",
+  descriptionAr: "تعلم كيف تحجز طاولة وتطلب الطعام وتدفع الحساب في المطعم",
+  icon: "Utensils",
+  color: "primary",
+  level: 3,
+  items: [
+    { english: "A table for two, please", arabic: "طاولة لشخصين من فضلك", transliteration: "a tay-bul for too, pleez", exampleSentence: { en: "Good evening. A table for two, please.", ar: "مساء الخير. طاولة لشخصين من فضلك." } },
+    { english: "I'd like to book a table", arabic: "أود حجز طاولة", transliteration: "ayd lyk too book a tay-bul", exampleSentence: { en: "I'd like to book a table for four at eight o'clock.", ar: "أود حجز طاولة لأربعة أشخاص في الساعة الثامنة." } },
+    { english: "Can I see the menu, please?", arabic: "هل يمكنني رؤية قائمة الطعام من فضلك؟", transliteration: "kan ay see thee men-yoo, pleez" },
+    { english: "Are you ready to order?", arabic: "هل أنتم مستعدون للطلب؟", transliteration: "ar yoo red-ee too or-der" },
+    { english: "I'd like the grilled chicken", arabic: "أريد الدجاج المشوي", transliteration: "ayd lyk thee grild chik-en", exampleSentence: { en: "I'd like the grilled chicken with rice, please.", ar: "أريد الدجاج المشوي مع الأرز من فضلك." } },
+    { english: "What do you recommend?", arabic: "ماذا تنصحني أن أطلب؟", transliteration: "wut doo yoo rek-uh-mend", exampleSentence: { en: "It's my first time here. What do you recommend?", ar: "هذه أول مرة لي هنا. ماذا تنصحني أن أطلب؟" } },
+    { english: "Is this dish spicy?", arabic: "هل هذا الطبق حار؟", transliteration: "iz this dish spy-see" },
+    { english: "I'm vegetarian", arabic: "أنا نباتي", transliteration: "aym vej-uh-ter-ee-an", exampleSentence: { en: "I'm vegetarian. Do you have any dishes without meat?", ar: "أنا نباتي. هل لديكم أطباق بدون لحم؟" } },
+    { english: "I'm allergic to nuts", arabic: "لدي حساسية من المكسرات", transliteration: "aym a-lur-jik too nuts", exampleSentence: { en: "I'm allergic to nuts. Does this cake have any?", ar: "لدي حساسية من المكسرات. هل في هذه الكعكة شيء منها؟" } },
+    { english: "Does it contain pork?", arabic: "هل يحتوي على لحم خنزير؟", transliteration: "duz it kon-tayn pork" },
+    { english: "Could I have some water, please?", arabic: "هل يمكنني الحصول على بعض الماء من فضلك؟", transliteration: "kood ay hav sum wo-ter, pleez" },
+    { english: "For the main course, I'll have the fish", arabic: "سآخذ السمك كطبق رئيسي", transliteration: "for thee mayn kors, ayl hav thee fish" },
+    { english: "Excuse me, this is cold", arabic: "عفوا، هذا الطعام بارد", transliteration: "eks-kyooz mee, this iz kohld", exampleSentence: { en: "Excuse me, this soup is cold. Could you heat it up?", ar: "عفوا، هذا الحساء بارد. هل يمكنك تسخينه؟" } },
+    { english: "It was delicious", arabic: "كان لذيذا", transliteration: "it woz dee-lish-us", exampleSentence: { en: "Thank you, the meal was delicious.", ar: "شكرا لك، كانت الوجبة لذيذة." } },
+    { english: "Can we have the bill, please?", arabic: "هل يمكننا الحصول على الحساب من فضلك؟", transliteration: "kan wee hav thee bil, pleez", exampleSentence: { en: "We're finished. Can we have the bill, please?", ar: "انتهينا. هل يمكننا الحصول على الحساب من فضلك؟" } },
+    { english: "Is service included?", arabic: "هل الخدمة مشمولة في الحساب؟", transliteration: "iz sur-vis in-kloo-ded" },
+    { english: "Can I take this to go?", arabic: "هل يمكنني أخذ هذا معي؟", transliteration: "kan ay tayk this too goh", exampleSentence: { en: "I can't finish it. Can I take this to go?", ar: "لا أستطيع إنهاءه. هل يمكنني أخذه معي؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تطلب الحساب بالإنجليزية؟", options: ["Can we have the bill, please?", "Can we have the menu, please?", "A table for two, please", "Are you ready to order?"], correctAnswer: "Can we have the bill, please?" },
+    { id: "q2", questionAr: "ما معنى 'What do you recommend?'؟", options: ["ماذا تنصحني أن أطلب؟", "هل أنتم مستعدون للطلب؟", "هل هذا الطبق حار؟", "هل الخدمة مشمولة؟"], correctAnswer: "ماذا تنصحني أن أطلب؟" },
+    { id: "q3", questionAr: "كيف تقول 'لدي حساسية من المكسرات' بالإنجليزية؟", options: ["I'm allergic to nuts", "I'm vegetarian", "I don't like nuts", "I'd like some nuts"], correctAnswer: "I'm allergic to nuts" },
+    { id: "q4", questionAr: "ما معنى كلمة 'spicy'؟", options: ["حار", "بارد", "مالح", "حلو"], correctAnswer: "حار" },
+    { id: "q5", questionAr: "أكمل الجملة: I'd like to ___ a table for four.", options: ["book", "cook", "read", "take"], correctAnswer: "book" },
+  ],
+};

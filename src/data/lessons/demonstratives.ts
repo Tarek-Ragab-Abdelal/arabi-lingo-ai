@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const demonstrativesLesson: Lesson = {
+  id: "demonstratives",
+  titleAr: "أسماء الإشارة",
+  titleEn: "This, That, These, Those",
+  category: "قواعد",
+  descriptionAr: "تعلم استخدام this و that و these و those للإشارة إلى القريب والبعيد",
+  icon: "Pointer",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "this", arabic: "هذا، هذه (للمفرد القريب)", transliteration: "this", exampleSentence: { en: "This is my phone", ar: "هذا هاتفي" } },
+    { english: "that", arabic: "ذلك، تلك (للمفرد البعيد)", transliteration: "that", exampleSentence: { en: "That is my car over there", ar: "تلك سيارتي هناك" } },
+    { english: "these", arabic: "هؤلاء، هذه (للجمع القريب)", transliteration: "theez", exampleSentence: { en: "These are my friends", ar: "هؤلاء أصدقائي" } },
+    { english: "those", arabic: "أولئك، تلك (للجمع البعيد)", transliteration: "thohz", exampleSentence: { en: "Those buildings are very tall", ar: "تلك المباني عالية جداً" } },
+    { english: "this book", arabic: "هذا الكتاب", transliteration: "this book", exampleSentence: { en: "This book is interesting", ar: "هذا الكتاب ممتع" } },
+    { english: "this bag", arabic: "هذه الحقيبة", transliteration: "this bag", exampleSentence: { en: "This bag is heavy", ar: "هذه الحقيبة ثقيلة" } },
+    { english: "that man", arabic: "ذلك الرجل", transliteration: "that man", exampleSentence: { en: "That man is my teacher", ar: "ذلك الرجل معلمي" } },
+    { english: "that house", arabic: "ذلك البيت", transliteration: "that hows", exampleSentence: { en: "That house is very old", ar: "ذلك البيت قديم جداً" } },
+    { english: "these keys", arabic: "هذه المفاتيح", transliteration: "theez keez", exampleSentence: { en: "These keys are not mine", ar: "هذه المفاتيح ليست لي" } },
+    { english: "these children", arabic: "هؤلاء الأطفال", transliteration: "theez chil-dren", exampleSentence: { en: "These children are my students", ar: "هؤلاء الأطفال تلاميذي" } },
+    { english: "those cars", arabic: "تلك السيارات", transliteration: "thohz karz", exampleSentence: { en: "Those cars are expensive", ar: "تلك السيارات غالية" } },
+    { english: "those people", arabic: "أولئك الناس", transliteration: "thohz pee-pel", exampleSentence: { en: "Those people are waiting for the bus", ar: "أولئك الناس ينتظرون الحافلة" } },
+    { english: "What is this?", arabic: "ما هذا؟", transliteration: "wut iz this", exampleSentence: { en: "What is this? It's a pen.", ar: "ما هذا؟ إنه قلم." } },
+    { english: "Who is that?", arabic: "من ذلك؟", transliteration: "hoo iz that", exampleSentence: { en: "Who is that woman?", ar: "من تلك المرأة؟" } },
+    { english: "Are these yours?", arabic: "هل هذه لك؟", transliteration: "ar theez yorz", exampleSentence: { en: "Are these your glasses?", ar: "هل هذه نظارتك؟" } },
+    { english: "This is Omar", arabic: "هذا عمر", transliteration: "this iz oh-mar", exampleSentence: { en: "This is Omar, my colleague", ar: "هذا عمر، زميلي" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الكلمة الصحيحة لتعني 'هذا الكتاب هنا لي': '___ book here is mine'", options: ["These", "This", "Those", "That"], correctAnswer: "This" },
+    { id: "q2", questionAr: "اختر الكلمة الصحيحة لتعني 'تلك السيارات هناك غالية': '___ cars over there are expensive'", options: ["This", "These", "That", "Those"], correctAnswer: "Those" },
+    { id: "q3", questionAr: "اختر الكلمة الصحيحة لتعني 'هؤلاء الأطفال هنا تلاميذي': '___ children here are my students'", options: ["These", "This", "That", "Those"], correctAnswer: "These" },
+    { id: "q4", questionAr: "ما معنى 'Who is that?'؟", options: ["ما هذا؟", "أين ذلك؟", "من ذلك؟", "من هؤلاء؟"], correctAnswer: "من ذلك؟" },
+    { id: "q5", questionAr: "كيف تقول 'هذه المفاتيح ليست لي' بالإنجليزية؟", options: ["This keys are not mine", "These keys are not mine", "These keys is not mine", "Those key are not mine"], correctAnswer: "These keys are not mine" },
+  ],
+};

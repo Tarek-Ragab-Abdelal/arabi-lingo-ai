@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const animalsLesson: Lesson = {
+  id: "animals",
+  titleAr: "الحيوانات",
+  titleEn: "Animals",
+  category: "مفردات",
+  descriptionAr: "تعلم أسماء الحيوانات الأليفة وحيوانات المزرعة والحيوانات البرية",
+  icon: "PawPrint",
+  color: "primary",
+  level: 1,
+  items: [
+    { english: "Animal", arabic: "الحيوان", transliteration: "an-i-mal" },
+    { english: "Cat", arabic: "القطة", transliteration: "kat", exampleSentence: { en: "We have a white cat.", ar: "لدينا قطة بيضاء." } },
+    { english: "Dog", arabic: "الكلب", transliteration: "dog", exampleSentence: { en: "The dog is in the garden.", ar: "الكلب في الحديقة." } },
+    { english: "Bird", arabic: "الطائر", transliteration: "burd", exampleSentence: { en: "The bird is singing.", ar: "الطائر يغرد." } },
+    { english: "Fish", arabic: "السمكة", transliteration: "fish" },
+    { english: "Horse", arabic: "الحصان", transliteration: "hors", exampleSentence: { en: "My uncle has a horse.", ar: "لدى عمي حصان." } },
+    { english: "Camel", arabic: "الجمل", transliteration: "kam-el", exampleSentence: { en: "Camels live in the desert.", ar: "تعيش الجمال في الصحراء." } },
+    { english: "Cow", arabic: "البقرة", transliteration: "kow", exampleSentence: { en: "We get milk from cows.", ar: "نحصل على الحليب من الأبقار." } },
+    { english: "Sheep", arabic: "الخروف", transliteration: "sheep", exampleSentence: { en: "We buy a sheep for Eid.", ar: "نشتري خروفا للعيد." } },
+    { english: "Goat", arabic: "الماعز", transliteration: "goht" },
+    { english: "Chicken", arabic: "الدجاجة", transliteration: "chik-en" },
+    { english: "Donkey", arabic: "الحمار", transliteration: "don-kee" },
+    { english: "Lion", arabic: "الأسد", transliteration: "lay-on", exampleSentence: { en: "The lion is a strong animal.", ar: "الأسد حيوان قوي." } },
+    { english: "Elephant", arabic: "الفيل", transliteration: "el-e-fant", exampleSentence: { en: "The elephant is very big.", ar: "الفيل كبير جدا." } },
+    { english: "Monkey", arabic: "القرد", transliteration: "mun-kee" },
+    { english: "Snake", arabic: "الثعبان", transliteration: "snayk" },
+    { english: "Mouse", arabic: "الفأر", transliteration: "mows" },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تقول 'القطة' بالإنجليزية؟", options: ["Cat", "Dog", "Cow", "Goat"], correctAnswer: "Cat" },
+    { id: "q2", questionAr: "ما معنى 'Camel'؟", options: ["الجمل", "الحصان", "الحمار", "الخروف"], correctAnswer: "الجمل" },
+    { id: "q3", questionAr: "كيف تقول 'الفيل' بالإنجليزية؟", options: ["Elephant", "Lion", "Monkey", "Snake"], correctAnswer: "Elephant" },
+    { id: "q4", questionAr: "ما معنى 'Bird'؟", options: ["الطائر", "السمكة", "الفأر", "القرد"], correctAnswer: "الطائر" },
+    { id: "q5", questionAr: "أي حيوان نحصل منه على الحليب؟", options: ["Cow", "Lion", "Snake", "Mouse"], correctAnswer: "Cow" },
+  ],
+};

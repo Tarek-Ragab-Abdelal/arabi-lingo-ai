@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const familyLesson: Lesson = {
+  id: "family",
+  titleAr: "العائلة",
+  titleEn: "Family",
+  category: "مفردات",
+  descriptionAr: "تعلم أسماء أفراد العائلة والأقارب بالإنجليزية",
+  icon: "Users",
+  color: "primary",
+  level: 1,
+  items: [
+    { english: "Family", arabic: "العائلة", transliteration: "fam-i-lee", exampleSentence: { en: "I love my family.", ar: "أحب عائلتي." } },
+    { english: "Mother", arabic: "الأم", transliteration: "muth-er", exampleSentence: { en: "My mother is a teacher.", ar: "أمي معلمة." } },
+    { english: "Father", arabic: "الأب", transliteration: "faa-ther", exampleSentence: { en: "My father works in Cairo.", ar: "أبي يعمل في القاهرة." } },
+    { english: "Parents", arabic: "الوالدان", transliteration: "pair-ents", exampleSentence: { en: "My parents live in Alexandria.", ar: "يعيش والداي في الإسكندرية." } },
+    { english: "Brother", arabic: "الأخ", transliteration: "bruth-er", exampleSentence: { en: "I have one brother.", ar: "لدي أخ واحد." } },
+    { english: "Sister", arabic: "الأخت", transliteration: "sis-ter", exampleSentence: { en: "My sister is ten years old.", ar: "عمر أختي عشر سنوات." } },
+    { english: "Son", arabic: "الابن", transliteration: "sun", exampleSentence: { en: "Their son is a doctor.", ar: "ابنهم طبيب." } },
+    { english: "Daughter", arabic: "الابنة", transliteration: "daw-ter" },
+    { english: "Husband", arabic: "الزوج", transliteration: "huz-band", exampleSentence: { en: "Her husband is from Amman.", ar: "زوجها من عمّان." } },
+    { english: "Wife", arabic: "الزوجة", transliteration: "wayf" },
+    { english: "Grandfather", arabic: "الجد", transliteration: "grand-faa-ther", exampleSentence: { en: "My grandfather is seventy years old.", ar: "عمر جدي سبعون عاما." } },
+    { english: "Grandmother", arabic: "الجدة", transliteration: "grand-muth-er" },
+    { english: "Uncle", arabic: "العم أو الخال", transliteration: "un-kel", exampleSentence: { en: "My uncle has a big house.", ar: "لدى عمي بيت كبير." } },
+    { english: "Aunt", arabic: "العمة أو الخالة", transliteration: "ant" },
+    { english: "Cousin", arabic: "ابن أو ابنة العم أو الخال", transliteration: "kuz-in", exampleSentence: { en: "My cousin and I go to the same school.", ar: "أنا وابن عمي نذهب إلى المدرسة نفسها." } },
+    { english: "Children", arabic: "الأطفال", transliteration: "chil-dren", exampleSentence: { en: "They have three children.", ar: "لديهم ثلاثة أطفال." } },
+    { english: "Baby", arabic: "الطفل الرضيع", transliteration: "bay-bee" },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تقول 'الأم' بالإنجليزية؟", options: ["Mother", "Father", "Sister", "Wife"], correctAnswer: "Mother" },
+    { id: "q2", questionAr: "ما معنى 'Brother'؟", options: ["الأخ", "الأخت", "الأب", "الابن"], correctAnswer: "الأخ" },
+    { id: "q3", questionAr: "كلمة 'Uncle' تعني العم، وماذا تعني أيضا؟", options: ["الخال", "الجد", "ابن العم", "الزوج"], correctAnswer: "الخال" },
+    { id: "q4", questionAr: "كيف تقول 'الجدة' بالإنجليزية؟", options: ["Grandmother", "Grandfather", "Aunt", "Daughter"], correctAnswer: "Grandmother" },
+    { id: "q5", questionAr: "ما معنى 'Husband'؟", options: ["الزوج", "الزوجة", "العم", "الابن"], correctAnswer: "الزوج" },
+  ],
+};

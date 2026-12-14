@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { BackLink } from "@/components/PageIntro";
 import { GradeMark } from "@/components/GradeMark";
 import NotFound from "./NotFound";
-import { percent, saveLessonScore } from "@/lib/progress";
+import { percent, saveLessonScore, shuffledOptions } from "@/lib/progress";
 import { cn } from "@/lib/utils";
 import { MixedText } from "@/components/MixedText";
 
@@ -132,7 +132,7 @@ const QuizPage = () => {
         </h1>
 
         <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {quiz.options.map((option) => {
+          {shuffledOptions(`${lessonId}-${quiz.id}`, quiz.options).map((option) => {
             const isSelected = selected === option;
             const isCorrect = option === quiz.correctAnswer;
             const showCorrect = Boolean(selected) && isCorrect;

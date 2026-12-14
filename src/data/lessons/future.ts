@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const futureLesson: Lesson = {
+  id: "future",
+  titleAr: "المستقبل",
+  titleEn: "Future: will and going to",
+  category: "قواعد",
+  descriptionAr: "تعلم الحديث عن المستقبل باستخدام will و going to",
+  icon: "CalendarClock",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "I will help", arabic: "سأساعد", transliteration: "ay wil help", exampleSentence: { en: "I will help you with your homework", ar: "سأساعدك في واجبك" } },
+    { english: "It will rain", arabic: "ستمطر", transliteration: "it wil rayn", exampleSentence: { en: "I think it will rain tomorrow", ar: "أظن أنها ستمطر غداً" } },
+    { english: "She will be", arabic: "ستكون", transliteration: "shee wil bee", exampleSentence: { en: "She will be thirty next year", ar: "ستبلغ الثلاثين من عمرها العام القادم" } },
+    { english: "I'll call", arabic: "سأتصل", transliteration: "ayl kol", exampleSentence: { en: "I'll call you tonight", ar: "سأتصل بك الليلة" } },
+    { english: "We'll see", arabic: "سنرى", transliteration: "weel see", exampleSentence: { en: "We'll see you at the weekend", ar: "سنراك في عطلة نهاية الأسبوع" } },
+    { english: "He won't come", arabic: "لن يأتي", transliteration: "hee wohnt kum", exampleSentence: { en: "He won't come to the party", ar: "لن يأتي إلى الحفلة" } },
+    { english: "Will you come?", arabic: "هل ستأتي؟", transliteration: "wil yoo kum", exampleSentence: { en: "Will you come to the wedding?", ar: "هل ستأتي إلى حفل الزفاف؟" } },
+    { english: "I'm going to travel", arabic: "سأسافر (خطة)", transliteration: "aym goh-ing too trav-el", exampleSentence: { en: "I'm going to travel to Dubai next month", ar: "سأسافر إلى دبي الشهر القادم" } },
+    { english: "She is going to study", arabic: "ستدرس", transliteration: "shee iz goh-ing too stud-ee", exampleSentence: { en: "She is going to study medicine", ar: "ستدرس الطب" } },
+    { english: "We are going to buy", arabic: "سنشتري", transliteration: "wee ar goh-ing too by", exampleSentence: { en: "We are going to buy a new flat", ar: "سنشتري شقة جديدة" } },
+    { english: "They are going to visit", arabic: "سيزورون", transliteration: "thay ar goh-ing too viz-it", exampleSentence: { en: "They are going to visit their grandmother on Friday", ar: "سيزورون جدتهم يوم الجمعة" } },
+    { english: "It's going to rain", arabic: "ستمطر (هناك دليل)", transliteration: "its goh-ing too rayn", exampleSentence: { en: "Look at the clouds, it's going to rain", ar: "انظر إلى الغيوم، ستمطر" } },
+    { english: "I'm not going to work", arabic: "لن أعمل", transliteration: "aym not goh-ing too wurk", exampleSentence: { en: "I'm not going to work tomorrow", ar: "لن أعمل غداً" } },
+    { english: "Are you going to watch?", arabic: "هل ستشاهد؟", transliteration: "ar yoo goh-ing too woch", exampleSentence: { en: "Are you going to watch the match tonight?", ar: "هل ستشاهد المباراة الليلة؟" } },
+    { english: "tomorrow", arabic: "غداً", transliteration: "too-mor-oh", exampleSentence: { en: "I will see you tomorrow", ar: "سأراك غداً" } },
+    { english: "next week", arabic: "الأسبوع القادم", transliteration: "nekst week", exampleSentence: { en: "The course will start next week", ar: "ستبدأ الدورة الأسبوع القادم" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "أكمل الجملة: 'I'm going ___ travel to Dubai next month'", options: ["for", "to", "at", "will"], correctAnswer: "to" },
+    { id: "q2", questionAr: "اختر الصيغة الصحيحة: 'She will ___ thirty next year'", options: ["is", "being", "be", "to be"], correctAnswer: "be" },
+    { id: "q3", questionAr: "اختر الصيغة الصحيحة: 'He ___ come to the party, he is busy'", options: ["doesn't will", "won't", "not will", "willn't"], correctAnswer: "won't" },
+    { id: "q4", questionAr: "ما معنى 'I'll call you tonight'؟", options: ["سأتصل بك الليلة", "اتصلت بك الليلة", "أتصل بك كل ليلة", "لن أتصل بك الليلة"], correctAnswer: "سأتصل بك الليلة" },
+    { id: "q5", questionAr: "كيف تقول 'سنشتري شقة جديدة' بالإنجليزية؟", options: ["We going to buy a new flat", "We are going buy a new flat", "We are go to buy a new flat", "We are going to buy a new flat"], correctAnswer: "We are going to buy a new flat" },
+  ],
+};

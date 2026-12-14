@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const hobbiesLesson: Lesson = {
+  id: "hobbies",
+  titleAr: "الهوايات والرياضة",
+  titleEn: "Hobbies and Sports",
+  category: "محادثة",
+  descriptionAr: "تعلم كيف تتحدث عن هواياتك والرياضات التي تحبها وتسأل الآخرين عن أوقات فراغهم",
+  icon: "Trophy",
+  color: "primary",
+  level: 3,
+  items: [
+    { english: "What do you do in your free time?", arabic: "ماذا تفعل في وقت فراغك؟", transliteration: "wut doo yoo doo in yor free tym", exampleSentence: { en: "What do you do in your free time? I usually read.", ar: "ماذا تفعل في وقت فراغك؟ عادة أقرأ." } },
+    { english: "What are your hobbies?", arabic: "ما هواياتك؟", transliteration: "wut ar yor hob-eez" },
+    { english: "I like reading", arabic: "أحب القراءة", transliteration: "ay lyk ree-ding", exampleSentence: { en: "I like reading novels before I sleep.", ar: "أحب قراءة الروايات قبل أن أنام." } },
+    { english: "I enjoy cooking", arabic: "أستمتع بالطبخ", transliteration: "ay en-joy kook-ing" },
+    { english: "I play football", arabic: "ألعب كرة القدم", transliteration: "ay play foot-bol", exampleSentence: { en: "I play football with my friends every Friday.", ar: "ألعب كرة القدم مع أصدقائي كل يوم جمعة." } },
+    { english: "I go swimming", arabic: "أمارس السباحة", transliteration: "ay goh swim-ing", exampleSentence: { en: "I go swimming twice a week.", ar: "أمارس السباحة مرتين في الأسبوع." } },
+    { english: "I go to the gym", arabic: "أذهب إلى النادي الرياضي", transliteration: "ay goh too thee jim", exampleSentence: { en: "I go to the gym after work.", ar: "أذهب إلى النادي الرياضي بعد العمل." } },
+    { english: "I do yoga", arabic: "أمارس اليوغا", transliteration: "ay doo yoh-ga" },
+    { english: "I'm a big fan of tennis", arabic: "أنا من أشد محبي التنس", transliteration: "aym a big fan ov ten-is" },
+    { english: "Which team do you support?", arabic: "أي فريق تشجع؟", transliteration: "wich teem doo yoo su-port", exampleSentence: { en: "Which team do you support? I support Al Ahly.", ar: "أي فريق تشجع؟ أشجع الأهلي." } },
+    { english: "Did you watch the match last night?", arabic: "هل شاهدت المباراة ليلة أمس؟", transliteration: "did yoo woch thee mach last nyt" },
+    { english: "Who won?", arabic: "من فاز؟", transliteration: "hoo wun" },
+    { english: "It was a draw", arabic: "انتهت بالتعادل", transliteration: "it woz a draw", exampleSentence: { en: "It was a draw, one-one.", ar: "انتهت بالتعادل، واحد لواحد." } },
+    { english: "I'm learning to play the guitar", arabic: "أتعلم العزف على الجيتار", transliteration: "aym lur-ning too play thee gi-tar" },
+    { english: "I'm interested in photography", arabic: "أنا مهتم بالتصوير الفوتوغرافي", transliteration: "aym in-tres-ted in fo-tog-ra-fee", exampleSentence: { en: "I'm interested in photography, especially nature photos.", ar: "أنا مهتم بالتصوير الفوتوغرافي، وخاصة صور الطبيعة." } },
+    { english: "I'm not into sports", arabic: "لا أهتم كثيرا بالرياضة", transliteration: "aym not in-too sports" },
+    { english: "Do you want to join us?", arabic: "هل تريد الانضمام إلينا؟", transliteration: "doo yoo wont too joyn us", exampleSentence: { en: "We're going hiking on Saturday. Do you want to join us?", ar: "سنذهب للمشي في الطبيعة يوم السبت. هل تريد الانضمام إلينا؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'What do you do in your free time?'؟", options: ["ماذا تفعل في وقت فراغك؟", "ما عملك؟", "متى تنتهي من العمل؟", "ماذا تفعل الآن؟"], correctAnswer: "ماذا تفعل في وقت فراغك؟" },
+    { id: "q2", questionAr: "كيف تقول 'أي فريق تشجع؟' بالإنجليزية؟", options: ["Which team do you support?", "Which team won?", "Where is your team?", "Do you play for a team?"], correctAnswer: "Which team do you support?" },
+    { id: "q3", questionAr: "ما معنى 'It was a draw'؟", options: ["انتهت بالتعادل", "فزنا", "خسرنا", "ألغيت المباراة"], correctAnswer: "انتهت بالتعادل" },
+    { id: "q4", questionAr: "أكمل الجملة: I ___ swimming twice a week.", options: ["go", "play", "have", "make"], correctAnswer: "go" },
+    { id: "q5", questionAr: "أكمل الجملة: I ___ football with my friends.", options: ["play", "go", "do", "make"], correctAnswer: "play" },
+  ],
+};

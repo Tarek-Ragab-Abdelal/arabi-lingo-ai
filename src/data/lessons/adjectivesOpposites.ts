@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const adjectivesOppositesLesson: Lesson = {
+  id: "adjectives-opposites",
+  titleAr: "الصفات وأضدادها",
+  titleEn: "Adjectives and Opposites",
+  category: "قواعد",
+  descriptionAr: "تعلم صفات شائعة مع أضدادها لوصف الأشخاص والأشياء",
+  icon: "ArrowLeftRight",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "big, small", arabic: "كبير، صغير", transliteration: "big, smol", exampleSentence: { en: "Our house is big, but our car is small", ar: "بيتنا كبير، لكن سيارتنا صغيرة" } },
+    { english: "hot, cold", arabic: "ساخن، بارد", transliteration: "hot, kohld", exampleSentence: { en: "The tea is hot and the water is cold", ar: "الشاي ساخن والماء بارد" } },
+    { english: "tall, short", arabic: "طويل، قصير (للأشخاص)", transliteration: "tol, short", exampleSentence: { en: "My father is tall, but my mother is short", ar: "أبي طويل، لكن أمي قصيرة" } },
+    { english: "long, short", arabic: "طويل، قصير (للأشياء)", transliteration: "long, short", exampleSentence: { en: "Her hair is long and my hair is short", ar: "شعرها طويل وشعري قصير" } },
+    { english: "old, new", arabic: "قديم، جديد", transliteration: "ohld, nyoo", exampleSentence: { en: "My phone is old, but my laptop is new", ar: "هاتفي قديم، لكن حاسوبي المحمول جديد" } },
+    { english: "young, old", arabic: "صغير السن، كبير السن", transliteration: "yung, ohld", exampleSentence: { en: "My grandfather is old, and my sister is young", ar: "جدي كبير في السن، وأختي صغيرة" } },
+    { english: "fast, slow", arabic: "سريع، بطيء", transliteration: "fast, sloh", exampleSentence: { en: "The train is fast, but the bus is slow", ar: "القطار سريع، لكن الحافلة بطيئة" } },
+    { english: "expensive, cheap", arabic: "غالٍ، رخيص", transliteration: "eks-pen-siv, cheep", exampleSentence: { en: "This watch is expensive, but that one is cheap", ar: "هذه الساعة غالية، لكن تلك رخيصة" } },
+    { english: "easy, difficult", arabic: "سهل، صعب", transliteration: "ee-zee, dif-i-kult", exampleSentence: { en: "The first question is easy, but the second is difficult", ar: "السؤال الأول سهل، لكن الثاني صعب" } },
+    { english: "happy, sad", arabic: "سعيد، حزين", transliteration: "hap-ee, sad", exampleSentence: { en: "She is happy today, not sad", ar: "هي سعيدة اليوم، وليست حزينة" } },
+    { english: "clean, dirty", arabic: "نظيف، متسخ", transliteration: "kleen, dur-tee", exampleSentence: { en: "The kitchen is clean, but the floor is dirty", ar: "المطبخ نظيف، لكن الأرضية متسخة" } },
+    { english: "full, empty", arabic: "ممتلئ، فارغ", transliteration: "fool, emp-tee", exampleSentence: { en: "The bus is full, but the train is empty", ar: "الحافلة ممتلئة، لكن القطار فارغ" } },
+    { english: "rich, poor", arabic: "غني، فقير", transliteration: "rich, poor", exampleSentence: { en: "He was poor, but now he is rich", ar: "كان فقيراً، لكنه الآن غني" } },
+    { english: "heavy, light", arabic: "ثقيل، خفيف", transliteration: "hev-ee, lyt", exampleSentence: { en: "This bag is heavy, but that bag is light", ar: "هذه الحقيبة ثقيلة، لكن تلك الحقيبة خفيفة" } },
+    { english: "open, closed", arabic: "مفتوح، مغلق", transliteration: "oh-pen, klohzd", exampleSentence: { en: "The shop is open, but the bank is closed", ar: "المتجر مفتوح، لكن البنك مغلق" } },
+    { english: "early, late", arabic: "مبكر، متأخر", transliteration: "ur-lee, layt", exampleSentence: { en: "I am early today, but Ali is late", ar: "جئت مبكراً اليوم، لكن علي تأخر" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'difficult'؟", options: ["سهل", "صعب", "سريع", "نظيف"], correctAnswer: "صعب" },
+    { id: "q2", questionAr: "ما عكس 'expensive'؟", options: ["rich", "easy", "cheap", "new"], correctAnswer: "cheap" },
+    { id: "q3", questionAr: "أكمل الجملة لتعني 'الزجاجة ليست ممتلئة، إنها فارغة': 'The bottle is not full, it is ___'", options: ["empty", "clean", "heavy", "open"], correctAnswer: "empty" },
+    { id: "q4", questionAr: "أكمل الجملة لتعني 'القطار سريع، لكن الحافلة بطيئة': 'The train is fast, but the bus is ___'", options: ["fast", "cheap", "slow", "full"], correctAnswer: "slow" },
+    { id: "q5", questionAr: "كيف تقول 'متسخ' بالإنجليزية؟", options: ["clean", "empty", "poor", "dirty"], correctAnswer: "dirty" },
+  ],
+};

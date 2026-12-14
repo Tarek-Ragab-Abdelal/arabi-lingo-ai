@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const pastSimpleLesson: Lesson = {
+  id: "past-simple",
+  titleAr: "الماضي البسيط",
+  titleEn: "Past Simple",
+  category: "قواعد",
+  descriptionAr: "تعلم الحديث عن أحداث انتهت في الماضي بالأفعال المنتظمة والشاذة",
+  icon: "History",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "I worked", arabic: "عملت", transliteration: "ay wurkt", exampleSentence: { en: "I worked in Dubai last year", ar: "عملت في دبي العام الماضي" } },
+    { english: "She cooked", arabic: "طبخت", transliteration: "shee kookt", exampleSentence: { en: "She cooked rice yesterday", ar: "طبخت الأرز أمس" } },
+    { english: "We watched", arabic: "شاهدنا", transliteration: "wee wocht", exampleSentence: { en: "We watched a film last night", ar: "شاهدنا فيلماً ليلة أمس" } },
+    { english: "He studied", arabic: "درس", transliteration: "hee stud-eed", exampleSentence: { en: "He studied English at school", ar: "درس الإنجليزية في المدرسة" } },
+    { english: "They visited", arabic: "زاروا", transliteration: "thay viz-i-tid", exampleSentence: { en: "They visited Luxor in May", ar: "زاروا الأقصر في مايو" } },
+    { english: "I went", arabic: "ذهبت", transliteration: "ay went", exampleSentence: { en: "I went to the market yesterday", ar: "ذهبت إلى السوق أمس" } },
+    { english: "She ate", arabic: "أكلت", transliteration: "shee ayt", exampleSentence: { en: "She ate fish for lunch", ar: "أكلت سمكاً على الغداء" } },
+    { english: "We saw", arabic: "رأينا", transliteration: "wee saw", exampleSentence: { en: "We saw the pyramids", ar: "رأينا الأهرامات" } },
+    { english: "He had", arabic: "كان لديه، تناول", transliteration: "hee had", exampleSentence: { en: "He had breakfast at seven", ar: "تناول الإفطار في الساعة السابعة" } },
+    { english: "I made", arabic: "صنعت، أعددت", transliteration: "ay mayd", exampleSentence: { en: "I made tea for my mother", ar: "أعددت الشاي لأمي" } },
+    { english: "They came", arabic: "جاؤوا", transliteration: "thay kaym", exampleSentence: { en: "They came to the party", ar: "جاؤوا إلى الحفلة" } },
+    { english: "She took", arabic: "أخذت", transliteration: "shee took", exampleSentence: { en: "She took a taxi to the airport", ar: "أخذت سيارة أجرة إلى المطار" } },
+    { english: "He gave", arabic: "أعطى", transliteration: "hee gayv", exampleSentence: { en: "He gave me a gift", ar: "أعطاني هدية" } },
+    { english: "I bought", arabic: "اشتريت", transliteration: "ay bawt", exampleSentence: { en: "I bought a new phone", ar: "اشتريت هاتفاً جديداً" } },
+    { english: "She wrote", arabic: "كتبت", transliteration: "shee roht", exampleSentence: { en: "She wrote a letter to her friend", ar: "كتبت رسالة إلى صديقتها" } },
+    { english: "I didn't go", arabic: "لم أذهب", transliteration: "ay did-ent goh", exampleSentence: { en: "I didn't go to work yesterday", ar: "لم أذهب إلى العمل أمس" } },
+    { english: "Did you see?", arabic: "هل رأيت؟", transliteration: "did yoo see", exampleSentence: { en: "Did you see the match last night?", ar: "هل شاهدت المباراة ليلة أمس؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الفعل الصحيح: 'I ___ to Alexandria last summer'", options: ["go", "goed", "went", "goes"], correctAnswer: "went" },
+    { id: "q2", questionAr: "اختر الفعل الصحيح: 'She ___ a new dress yesterday'", options: ["bought", "buyed", "buys", "buy"], correctAnswer: "bought" },
+    { id: "q3", questionAr: "كيف تقول 'أعطاني هدية' بالإنجليزية؟", options: ["He gives me a gift", "He gave me a gift", "He give me a gift", "He gived me a gift"], correctAnswer: "He gave me a gift" },
+    { id: "q4", questionAr: "اختر الفعل الصحيح: 'He didn't ___ breakfast this morning'", options: ["ate", "eats", "eaten", "eat"], correctAnswer: "eat" },
+    { id: "q5", questionAr: "ما معنى 'She wrote a letter'؟", options: ["تكتب رسالة", "ستكتب رسالة", "قرأت رسالة", "كتبت رسالة"], correctAnswer: "كتبت رسالة" },
+  ],
+};

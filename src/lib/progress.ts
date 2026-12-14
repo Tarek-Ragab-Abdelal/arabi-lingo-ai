@@ -39,3 +39,19 @@ export function averageScore(entries: { quizScore?: number }[]) {
   if (scored.length === 0) return null;
   return Math.round(scored.reduce((sum, e) => sum + (e.quizScore ?? 0), 0) / scored.length);
 }
+
+/**
+ * Options in a stable shuffled order: the same question always shows the
+ * same order, but the right answer is not always in the first slot.
+ */
+export function shuffledOptions(seed: string, options: string[]) {
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619);
+  const out = [...options];
+  for (let i = out.length - 1; i > 0; i--) {
+    h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0;
+    const j = h % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}

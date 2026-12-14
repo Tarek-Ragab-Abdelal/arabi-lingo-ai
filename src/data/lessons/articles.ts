@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const articlesLesson: Lesson = {
+  id: "articles",
+  titleAr: "أدوات التعريف والتنكير",
+  titleEn: "Articles: a, an, the",
+  category: "قواعد",
+  descriptionAr: "تعلم متى تستخدم a و an و the قبل الأسماء",
+  icon: "Type",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "a book", arabic: "كتاب", transliteration: "a book", exampleSentence: { en: "I have a book", ar: "عندي كتاب" } },
+    { english: "a car", arabic: "سيارة", transliteration: "a kar", exampleSentence: { en: "He has a car", ar: "لديه سيارة" } },
+    { english: "a teacher", arabic: "معلم", transliteration: "a tee-cher", exampleSentence: { en: "She is a teacher", ar: "هي معلمة" } },
+    { english: "a university", arabic: "جامعة", transliteration: "a yoo-ni-ver-si-tee", exampleSentence: { en: "She studies at a university", ar: "تدرس في جامعة" } },
+    { english: "an apple", arabic: "تفاحة", transliteration: "an ap-el", exampleSentence: { en: "I eat an apple every day", ar: "آكل تفاحة كل يوم" } },
+    { english: "an egg", arabic: "بيضة", transliteration: "an eg", exampleSentence: { en: "I want an egg for breakfast", ar: "أريد بيضة على الإفطار" } },
+    { english: "an orange", arabic: "برتقالة", transliteration: "an or-inj", exampleSentence: { en: "She has an orange in her bag", ar: "معها برتقالة في حقيبتها" } },
+    { english: "an engineer", arabic: "مهندس", transliteration: "an en-ji-neer", exampleSentence: { en: "My brother is an engineer", ar: "أخي مهندس" } },
+    { english: "an umbrella", arabic: "مظلة", transliteration: "an um-brel-a", exampleSentence: { en: "Take an umbrella with you", ar: "خذ مظلة معك" } },
+    { english: "an hour", arabic: "ساعة (مدة زمنية)", transliteration: "an ow-er", exampleSentence: { en: "I waited for an hour", ar: "انتظرت لمدة ساعة" } },
+    { english: "the book", arabic: "الكتاب", transliteration: "thee book", exampleSentence: { en: "The book is on the table", ar: "الكتاب على الطاولة" } },
+    { english: "the cat", arabic: "القطة (المعروفة)", transliteration: "thee kat", exampleSentence: { en: "I have a cat. The cat is white.", ar: "عندي قطة. القطة بيضاء." } },
+    { english: "the sun", arabic: "الشمس", transliteration: "thee sun", exampleSentence: { en: "The sun is very hot today", ar: "الشمس حارة جداً اليوم" } },
+    { english: "the moon", arabic: "القمر", transliteration: "thee moon", exampleSentence: { en: "The moon is beautiful tonight", ar: "القمر جميل الليلة" } },
+    { english: "the Nile", arabic: "النيل", transliteration: "thee nyl", exampleSentence: { en: "The Nile is a long river", ar: "النيل نهر طويل" } },
+    { english: "the first day", arabic: "اليوم الأول", transliteration: "thee furst day", exampleSentence: { en: "Today is the first day of school", ar: "اليوم هو أول يوم في المدرسة" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "أي كلمة تأتي قبلها 'an'؟", options: ["book", "hour", "car", "university"], correctAnswer: "hour" },
+    { id: "q2", questionAr: "اختر الأداة الصحيحة: 'My brother is ___ engineer' (أخي مهندس)", options: ["a", "some", "an", "any"], correctAnswer: "an" },
+    { id: "q3", questionAr: "اختر الأداة الصحيحة: '___ sun is very hot today'", options: ["A", "An", "Some", "The"], correctAnswer: "The" },
+    { id: "q4", questionAr: "ما معنى 'an umbrella'؟", options: ["مظلات", "مظلة", "المظلة", "المظلات"], correctAnswer: "مظلة" },
+    { id: "q5", questionAr: "كيف تقول 'النيل نهر طويل' بالإنجليزية؟", options: ["A Nile is a long river", "An Nile is a long river", "The Nile is a long river", "The Nile are a long river"], correctAnswer: "The Nile is a long river" },
+  ],
+};

@@ -23,7 +23,7 @@ const TrainingPage = () => {
     <div className="container">
       <PageIntro
         title="التدريب"
-        description={`${count(allTrainingParagraphs.length, textsWord)} قصيرة بالإنجليزية، من تعريف بصديق إلى رحلة سفر. اقرأ النص أو استمع إليه، ثم أجب عن أسئلة الفهم.`}
+        description={`${count(allTrainingParagraphs.length, textsWord)} بالإنجليزية، من جولة في السوق إلى بدء مشروع صغير. اقرأ النص أو استمع إليه، ثم أجب عن أسئلة الفهم.`}
       />
 
       <ProgressTracker completed={done.length} total={allTrainingParagraphs.length} averageScore={averageScore(done)} unitLabel="نصوص" />

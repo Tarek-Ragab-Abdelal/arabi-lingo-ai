@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const prepositionsOfPlaceLesson: Lesson = {
+  id: "prepositions-of-place",
+  titleAr: "حروف الجر للمكان",
+  titleEn: "Prepositions of Place",
+  category: "قواعد",
+  descriptionAr: "تعلم الكلمات التي تصف مكان الأشياء والأشخاص",
+  icon: "MapPin",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "in", arabic: "في، داخل", transliteration: "in", exampleSentence: { en: "The keys are in my bag", ar: "المفاتيح في حقيبتي" } },
+    { english: "on", arabic: "على", transliteration: "on", exampleSentence: { en: "The phone is on the table", ar: "الهاتف على الطاولة" } },
+    { english: "under", arabic: "تحت", transliteration: "un-der", exampleSentence: { en: "The cat is under the bed", ar: "القطة تحت السرير" } },
+    { english: "next to", arabic: "بجانب", transliteration: "nekst too", exampleSentence: { en: "The bank is next to the hotel", ar: "البنك بجانب الفندق" } },
+    { english: "between", arabic: "بين", transliteration: "bee-tween", exampleSentence: { en: "The pharmacy is between the bank and the school", ar: "الصيدلية بين البنك والمدرسة" } },
+    { english: "behind", arabic: "خلف، وراء", transliteration: "bee-haynd", exampleSentence: { en: "The car is behind the house", ar: "السيارة خلف البيت" } },
+    { english: "in front of", arabic: "أمام", transliteration: "in frunt ov", exampleSentence: { en: "I'm waiting in front of the cinema", ar: "أنتظر أمام السينما" } },
+    { english: "above", arabic: "فوق", transliteration: "a-buv", exampleSentence: { en: "The clock is above the door", ar: "الساعة فوق الباب" } },
+    { english: "near", arabic: "قريب من", transliteration: "neer", exampleSentence: { en: "My house is near the metro station", ar: "بيتي قريب من محطة المترو" } },
+    { english: "opposite", arabic: "مقابل", transliteration: "op-o-zit", exampleSentence: { en: "The school is opposite the mosque", ar: "المدرسة مقابل المسجد" } },
+    { english: "in the kitchen", arabic: "في المطبخ", transliteration: "in thee kich-en", exampleSentence: { en: "My mother is in the kitchen", ar: "أمي في المطبخ" } },
+    { english: "on the wall", arabic: "على الحائط", transliteration: "on thee wol", exampleSentence: { en: "There is a picture on the wall", ar: "توجد صورة على الحائط" } },
+    { english: "under the chair", arabic: "تحت الكرسي", transliteration: "un-der thee cher", exampleSentence: { en: "Your shoes are under the chair", ar: "حذاؤك تحت الكرسي" } },
+    { english: "next to the window", arabic: "بجانب النافذة", transliteration: "nekst too thee win-doh", exampleSentence: { en: "I sit next to the window", ar: "أجلس بجانب النافذة" } },
+    { english: "behind the door", arabic: "خلف الباب", transliteration: "bee-haynd thee dor", exampleSentence: { en: "The bag is behind the door", ar: "الحقيبة خلف الباب" } },
+    { english: "in front of the hotel", arabic: "أمام الفندق", transliteration: "in frunt ov thee hoh-tel", exampleSentence: { en: "The taxi is in front of the hotel", ar: "سيارة الأجرة أمام الفندق" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'under'؟", options: ["فوق", "تحت", "خلف", "بين"], correctAnswer: "تحت" },
+    { id: "q2", questionAr: "كيف تقول 'أمام' بالإنجليزية؟", options: ["behind", "between", "in front of", "above"], correctAnswer: "in front of" },
+    { id: "q3", questionAr: "أكمل الجملة: 'The bank is next ___ the hotel'", options: ["of", "to", "at", "in"], correctAnswer: "to" },
+    { id: "q4", questionAr: "أكمل الجملة: 'The pharmacy is between the bank ___ the school'", options: ["or", "to", "with", "and"], correctAnswer: "and" },
+    { id: "q5", questionAr: "أكمل الجملة لتعني 'الساعة فوق الباب': 'The clock is ___ the door'", options: ["above", "under", "behind", "next to"], correctAnswer: "above" },
+  ],
+};

@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const phrasalVerbsLesson: Lesson = {
+  id: "phrasal-verbs",
+  titleAr: "الأفعال المركبة",
+  titleEn: "Phrasal Verbs",
+  category: "مفردات متخصصة",
+  descriptionAr: "تعلم الأفعال المركبة الأكثر استخداما في الإنجليزية اليومية ومعانيها في سياق الجمل",
+  icon: "Puzzle",
+  color: "primary",
+  level: 5,
+  items: [
+    { english: "Give up", arabic: "يستسلم، أو يقلع عن عادة", transliteration: "giv up", exampleSentence: { en: "My father gave up smoking last year.", ar: "أقلع أبي عن التدخين العام الماضي." } },
+    { english: "Look after", arabic: "يعتني بـ", transliteration: "look af-ter", exampleSentence: { en: "Can you look after my cat while I'm away?", ar: "هل يمكنك الاعتناء بقطتي أثناء غيابي؟" } },
+    { english: "Look for", arabic: "يبحث عن", transliteration: "look for", exampleSentence: { en: "I'm looking for my keys. Have you seen them?", ar: "أبحث عن مفاتيحي. هل رأيتها؟" } },
+    { english: "Find out", arabic: "يكتشف، يعرف معلومة", transliteration: "fynd owt", exampleSentence: { en: "I need to find out when the bank opens.", ar: "أحتاج أن أعرف متى يفتح البنك." } },
+    { english: "Turn on", arabic: "يشغل جهازا", transliteration: "turn on", exampleSentence: { en: "It's dark in here. Can you turn on the light?", ar: "المكان مظلم هنا. هل يمكنك تشغيل الضوء؟" } },
+    { english: "Turn off", arabic: "يطفئ جهازا", transliteration: "turn of", exampleSentence: { en: "Please turn off your phones during the exam.", ar: "من فضلكم أطفئوا هواتفكم أثناء الامتحان." } },
+    { english: "Get up", arabic: "ينهض من النوم", transliteration: "get up", exampleSentence: { en: "I get up at six o'clock every morning.", ar: "أنهض في الساعة السادسة كل صباح." } },
+    { english: "Run out of", arabic: "ينفد منه شيء", transliteration: "run owt ov", exampleSentence: { en: "We've run out of milk. I'll buy some.", ar: "نفد منا الحليب. سأشتري بعضا منه." } },
+    { english: "Put off", arabic: "يؤجل", transliteration: "poot of", exampleSentence: { en: "Never put off until tomorrow what you can do today.", ar: "لا تؤجل عمل اليوم إلى الغد." } },
+    { english: "Take off", arabic: "تقلع الطائرة، أو يخلع ملابسه", transliteration: "tayk of", exampleSentence: { en: "The plane took off on time.", ar: "أقلعت الطائرة في موعدها." } },
+    { english: "Put on", arabic: "يرتدي", transliteration: "poot on", exampleSentence: { en: "Put on your jacket, it's cold outside.", ar: "ارتد سترتك، الجو بارد في الخارج." } },
+    { english: "Pick up", arabic: "يقل شخصا بالسيارة، أو يلتقط شيئا", transliteration: "pik up", exampleSentence: { en: "I'll pick you up from the airport at nine.", ar: "سأقلك من المطار في الساعة التاسعة." } },
+    { english: "Call back", arabic: "يعاود الاتصال", transliteration: "kol bak", exampleSentence: { en: "He's in a meeting. Can you call back later?", ar: "إنه في اجتماع. هل يمكنك معاودة الاتصال لاحقا؟" } },
+    { english: "Get along with", arabic: "يتفاهم مع شخص، علاقته جيدة به", transliteration: "get a-long with", exampleSentence: { en: "I get along well with my colleagues.", ar: "علاقتي جيدة بزملائي في العمل." } },
+    { english: "Fill in", arabic: "يملأ استمارة", transliteration: "fil in", exampleSentence: { en: "Please fill in this form and sign it.", ar: "من فضلك املأ هذه الاستمارة ووقعها." } },
+    { english: "Carry on", arabic: "يواصل، يستمر", transliteration: "kar-ee on", exampleSentence: { en: "Sorry for interrupting. Please carry on.", ar: "آسف على المقاطعة. تفضل أكمل." } },
+    { english: "Break down", arabic: "يتعطل", transliteration: "brayk down", exampleSentence: { en: "Our car broke down on the way to Alexandria.", ar: "تعطلت سيارتنا في الطريق إلى الإسكندرية." } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'look after'؟", options: ["يعتني بـ", "يبحث عن", "ينظر خلفه", "يكتشف"], correctAnswer: "يعتني بـ" },
+    { id: "q2", questionAr: "أكمل الجملة: The meeting was ___ until next week because the manager was ill.", options: ["put off", "taken off", "turned off", "given up"], correctAnswer: "put off" },
+    { id: "q3", questionAr: "أكمل الجملة: It's too dark to read. Please ___ the light.", options: ["turn on", "turn off", "put off", "give up"], correctAnswer: "turn on" },
+    { id: "q4", questionAr: "كيف تقول 'نفد منا السكر' بالإنجليزية؟", options: ["We've run out of sugar", "We've found out sugar", "We've given up sugar", "We've picked up sugar"], correctAnswer: "We've run out of sugar" },
+    { id: "q5", questionAr: "ما معنى 'find out' في جملة 'I need to find out the train times'؟", options: ["أعرف", "أفقد", "أؤجل", "أعتني"], correctAnswer: "أعرف" },
+  ],
+};
