@@ -46,6 +46,17 @@
     /* Notebook rules */
     --rule: 214 38% 86%; /* faint blue ruled line */
 
+    /* Marker highlight and sticky-note paper */
+    --marker: 48 96% 62%;
+    --note: 50 92% 86%;
+
+    /* Notebook divider tabs, one per level */
+    --level-1: 223 64% 34%; /* ink blue */
+    --level-2: 158 46% 29%; /* green */
+    --level-3: 32 78% 38%; /* ochre */
+    --level-4: 5 61% 44%; /* red */
+    --level-5: 285 20% 36%; /* plum ink */
+
     --border: 37 16% 85%;
     --input: 37 16% 82%;
     --ring: 223 64% 34%;
@@ -131,8 +142,56 @@
   animation: rise-in 400ms var(--ease) both;
 }
 
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page {
+  animation: page-in 320ms var(--ease) both;
+}
+
+/* Ruled notebook paper: faint blue lines every 32px */
+.ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    hsl(var(--rule) / 0.9) 31px,
+    hsl(var(--rule) / 0.9) 32px
+  );
+}
+
+/* A marker stroke behind a phrase, slightly uneven like a real highlighter */
+.marker {
+  background-image: linear-gradient(
+    100deg,
+    hsl(var(--marker) / 0) 0.4em,
+    hsl(var(--marker) / 0.55) 0.6em,
+    hsl(var(--marker) / 0.45) 85%,
+    hsl(var(--marker) / 0) 99%
+  );
+  background-size: 100% 0.55em;
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* The teacher's handwriting: Ruqaa, used only for red-pen notes */
+.font-hand {
+  font-family: "Aref Ruqaa", "IBM Plex Sans Arabic", serif;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .animate-enter {
+  .animate-enter,
+  .animate-page {
     animation: none;
   }
 }

@@ -34,11 +34,11 @@ BASE_URL=/arabi-lingo-ai/ npm run build
 ## Where things live
 
 - `src/data/lessons/` and `src/data/training/`: all course content, one file per lesson
-- `src/data/levels.ts`: level names and descriptions
 - `src/pages/`: home, lesson list, lesson, quiz, training list, training passage, pronunciation
 - `src/lib/pronunciation.ts`: word-by-word comparison of what was heard with the target phrase
 - `src/hooks/useSpeechRecognition.ts`: listening through the browser's speech recognition
-- `src/components/TabBar.tsx`: the floating bottom bar on phones and tablets
+- `src/components/TabBar.tsx`: the floating bottom bar on phones and tablets, with a highlight that slides to the open section
+- `src/data/levels.ts`: level names, descriptions and each level's divider color
 - `src/components/WordPair.tsx`: the English and Arabic pair used across the app
 - `src/hooks/useSpeech.ts`: read-aloud, one voice at a time
 - `src/lib/progress.ts`: saving and reading quiz scores
