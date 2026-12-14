@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const transportLesson: Lesson = {
+  id: "transport",
+  titleAr: "المواصلات",
+  titleEn: "Transport",
+  category: "محادثة",
+  descriptionAr: "تعلم العبارات التي تحتاجها في الحافلة والمترو والقطار وسيارة الأجرة",
+  icon: "Bus",
+  color: "primary",
+  level: 3,
+  items: [
+    { english: "Which bus goes to the city center?", arabic: "أي حافلة تذهب إلى وسط المدينة؟", transliteration: "wich bus gohz too thee si-tee sen-ter" },
+    { english: "Does this bus stop at the university?", arabic: "هل تتوقف هذه الحافلة عند الجامعة؟", transliteration: "duz this bus stop at thee yoo-ni-ver-si-tee", exampleSentence: { en: "Excuse me, does this bus stop at Cairo University?", ar: "عفوا، هل تتوقف هذه الحافلة عند جامعة القاهرة؟" } },
+    { english: "A one-way ticket, please", arabic: "تذكرة ذهاب فقط من فضلك", transliteration: "a wun-way tik-et, pleez" },
+    { english: "A round-trip ticket to Alexandria, please", arabic: "تذكرة ذهاب وعودة إلى الإسكندرية من فضلك", transliteration: "a rownd-trip tik-et too al-eg-zan-dree-a, pleez", exampleSentence: { en: "A round-trip ticket to Alexandria, please. Second class.", ar: "تذكرة ذهاب وعودة إلى الإسكندرية من فضلك. الدرجة الثانية." } },
+    { english: "What time is the next train?", arabic: "متى موعد القطار التالي؟", transliteration: "wut tym iz thee nekst trayn", exampleSentence: { en: "What time is the next train to Aswan?", ar: "متى موعد القطار التالي إلى أسوان؟" } },
+    { english: "Which platform does it leave from?", arabic: "من أي رصيف يغادر؟", transliteration: "wich plat-form duz it leev from" },
+    { english: "The train is delayed", arabic: "القطار متأخر", transliteration: "thee trayn iz dee-layd", exampleSentence: { en: "The train is delayed by twenty minutes.", ar: "القطار متأخر عشرين دقيقة." } },
+    { english: "Where do I change for line 2?", arabic: "أين أنتقل إلى الخط 2؟", transliteration: "wer doo ay chaynj for lyn too", exampleSentence: { en: "Where do I change for metro line 2?", ar: "أين أنتقل إلى خط المترو رقم 2؟" } },
+    { english: "How many stops is it?", arabic: "كم محطة حتى أصل؟", transliteration: "how men-ee stops iz it" },
+    { english: "Is this seat taken?", arabic: "هل هذا المقعد محجوز؟", transliteration: "iz this seet tay-ken" },
+    { english: "I want to get off here", arabic: "أريد النزول هنا", transliteration: "ay wont too get of heer", exampleSentence: { en: "Excuse me, I want to get off at the next stop.", ar: "عفوا، أريد النزول في المحطة القادمة." } },
+    { english: "Take me to this address, please", arabic: "خذني إلى هذا العنوان من فضلك", transliteration: "tayk mee too this a-dres, pleez", exampleSentence: { en: "Take me to this address, please. It's near the mall.", ar: "خذني إلى هذا العنوان من فضلك. إنه قريب من المجمع التجاري." } },
+    { english: "How much is the fare?", arabic: "كم الأجرة؟", transliteration: "how much iz thee fer" },
+    { english: "Please turn on the meter", arabic: "من فضلك شغل العداد", transliteration: "pleez turn on thee mee-ter" },
+    { english: "Can you stop here, please?", arabic: "هل يمكنك التوقف هنا من فضلك؟", transliteration: "kan yoo stop heer, pleez" },
+    { english: "I'll book a ride on the app", arabic: "سأحجز رحلة عبر التطبيق", transliteration: "ayl book a ryd on thee ap", exampleSentence: { en: "It's late. I'll book a ride on the app.", ar: "الوقت متأخر. سأحجز رحلة عبر التطبيق." } },
+    { english: "There's a lot of traffic", arabic: "هناك زحام مروري شديد", transliteration: "therz a lot ov traf-ik", exampleSentence: { en: "Sorry I'm late, there was a lot of traffic.", ar: "آسف على التأخير، كان هناك زحام مروري شديد." } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'A round-trip ticket'؟", options: ["تذكرة ذهاب وعودة", "تذكرة ذهاب فقط", "تذكرة مجانية", "تذكرة مستردة"], correctAnswer: "تذكرة ذهاب وعودة" },
+    { id: "q2", questionAr: "كيف تسأل 'هل هذا المقعد محجوز؟' بالإنجليزية؟", options: ["Is this seat taken?", "Is this seat broken?", "Is this your bus?", "Is this the platform?"], correctAnswer: "Is this seat taken?" },
+    { id: "q3", questionAr: "ما معنى 'The train is delayed'؟", options: ["القطار متأخر", "القطار ممتلئ", "القطار سريع", "القطار ملغى"], correctAnswer: "القطار متأخر" },
+    { id: "q4", questionAr: "ما معنى كلمة 'fare'؟", options: ["الأجرة", "الرصيف", "المحطة", "الزحام"], correctAnswer: "الأجرة" },
+    { id: "q5", questionAr: "ما معنى 'I want to get off here'؟", options: ["أريد النزول هنا", "أريد الركوب هنا", "أريد الانتظار هنا", "أريد الدفع هنا"], correctAnswer: "أريد النزول هنا" },
+  ],
+};

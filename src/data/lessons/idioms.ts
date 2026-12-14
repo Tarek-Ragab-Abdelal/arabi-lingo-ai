@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const idiomsLesson: Lesson = {
+  id: "idioms",
+  titleAr: "التعابير الاصطلاحية",
+  titleEn: "Idioms",
+  category: "مفردات متخصصة",
+  descriptionAr: "تعلم تعابير إنجليزية شائعة لا يفهم معناها من كلماتها الحرفية",
+  icon: "Quote",
+  color: "primary",
+  level: 5,
+  items: [
+    { english: "Piece of cake", arabic: "أمر سهل جدا", transliteration: "pees ov kayk", exampleSentence: { en: "The exam was a piece of cake.", ar: "كان الامتحان سهلا جدا." } },
+    { english: "Break the ice", arabic: "يزيل الحرج ويبدأ الحديث مع أشخاص جدد، يكسر الجليد", transliteration: "brayk thee ys", exampleSentence: { en: "He told a funny story to break the ice.", ar: "روى قصة طريفة ليكسر الجليد." } },
+    { english: "Under the weather", arabic: "متوعك قليلا، ليس على ما يرام", transliteration: "un-der thee weth-er", exampleSentence: { en: "I'm feeling a bit under the weather today.", ar: "أشعر بتوعك بسيط اليوم." } },
+    { english: "Hit the books", arabic: "يذاكر بجد", transliteration: "hit thee books", exampleSentence: { en: "I have an exam tomorrow, so I need to hit the books tonight.", ar: "لدي امتحان غدا، لذا علي أن أذاكر بجد الليلة." } },
+    { english: "Once in a blue moon", arabic: "نادرا جدا", transliteration: "wuns in a bloo moon", exampleSentence: { en: "We only eat out once in a blue moon.", ar: "نادرا جدا ما نأكل خارج البيت." } },
+    { english: "Cost an arm and a leg", arabic: "باهظ الثمن جدا", transliteration: "kost an arm and a leg", exampleSentence: { en: "That new phone costs an arm and a leg.", ar: "ذلك الهاتف الجديد باهظ الثمن جدا." } },
+    { english: "Hit the nail on the head", arabic: "يصيب الهدف تماما، يصيب كبد الحقيقة", transliteration: "hit thee nayl on thee hed", exampleSentence: { en: "You hit the nail on the head. That's exactly the problem.", ar: "لقد أصبت كبد الحقيقة. هذه هي المشكلة بالضبط." } },
+    { english: "Kill two birds with one stone", arabic: "ينجز أمرين بعمل واحد، يضرب عصفورين بحجر واحد", transliteration: "kil too burdz with wun stohn", exampleSentence: { en: "I'll visit my aunt on my way to work and kill two birds with one stone.", ar: "سأزور خالتي في طريقي إلى العمل وأضرب عصفورين بحجر واحد." } },
+    { english: "Let the cat out of the bag", arabic: "يفشي سرا دون قصد", transliteration: "let thee kat owt ov thee bag", exampleSentence: { en: "It was a surprise party, but my brother let the cat out of the bag.", ar: "كانت حفلة مفاجئة، لكن أخي أفشى السر." } },
+    { english: "The ball is in your court", arabic: "القرار الآن بيدك", transliteration: "thee bol iz in yor kort", exampleSentence: { en: "I've made my offer. The ball is in your court now.", ar: "قدمت عرضي. القرار الآن بيدك." } },
+    { english: "Better late than never", arabic: "أن يأتي الشيء متأخرا خير من ألا يأتي أبدا", transliteration: "bet-er layt than nev-er", exampleSentence: { en: "He finally finished his degree at forty. Better late than never.", ar: "أنهى دراسته أخيرا في سن الأربعين. أن يأتي متأخرا خير من ألا يأتي أبدا." } },
+    { english: "Actions speak louder than words", arabic: "الأفعال أهم من الأقوال", transliteration: "ak-shunz speek low-der than wurdz", exampleSentence: { en: "Don't just promise. Actions speak louder than words.", ar: "لا تكتف بالوعود. الأفعال أهم من الأقوال." } },
+    { english: "Call it a day", arabic: "يتوقف عن العمل لهذا اليوم", transliteration: "kol it a day", exampleSentence: { en: "It's already eight o'clock. Let's call it a day.", ar: "الساعة الثامنة بالفعل. لنكتف بهذا القدر اليوم." } },
+    { english: "On the same page", arabic: "متفقون ولدينا الفهم نفسه", transliteration: "on thee saym payj", exampleSentence: { en: "Before we start, let's make sure we're all on the same page.", ar: "قبل أن نبدأ، لنتأكد أننا جميعا متفقون على الفهم نفسه." } },
+    { english: "Get cold feet", arabic: "يتردد ويخاف في اللحظة الأخيرة", transliteration: "get kohld feet", exampleSentence: { en: "He wanted to quit his job, but he got cold feet.", ar: "أراد أن يترك وظيفته، لكنه تراجع خوفا في اللحظة الأخيرة." } },
+    { english: "Easier said than done", arabic: "القول أسهل من الفعل", transliteration: "ee-zee-er sed than dun", exampleSentence: { en: "Saving money is easier said than done.", ar: "ادخار المال أسهل قولا منه فعلا." } },
+    { english: "Keep an eye on", arabic: "يراقب شيئا أو يحرسه", transliteration: "keep an y on", exampleSentence: { en: "Can you keep an eye on my bag for a minute?", ar: "هل يمكنك مراقبة حقيبتي لدقيقة؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى التعبير الاصطلاحي 'piece of cake'؟", options: ["أمر سهل جدا", "أمر مخيف", "أمر غالي الثمن", "أمر نادر الحدوث"], correctAnswer: "أمر سهل جدا" },
+    { id: "q2", questionAr: "ما معنى 'under the weather'؟", options: ["متوعك قليلا", "سعيد جدا", "مشغول جدا", "متأخر عن موعده"], correctAnswer: "متوعك قليلا" },
+    { id: "q3", questionAr: "ما معنى 'once in a blue moon'؟", options: ["نادرا جدا", "كل ليلة", "في الحال", "مرة كل شهر"], correctAnswer: "نادرا جدا" },
+    { id: "q4", questionAr: "أي تعبير يعني 'يذاكر بجد'؟", options: ["Hit the books", "Break the ice", "Call it a day", "Get cold feet"], correctAnswer: "Hit the books" },
+    { id: "q5", questionAr: "أي تعبير يقابل المثل العربي 'يضرب عصفورين بحجر واحد'؟", options: ["Kill two birds with one stone", "Let the cat out of the bag", "Cost an arm and a leg", "The ball is in your court"], correctAnswer: "Kill two birds with one stone" },
+  ],
+};

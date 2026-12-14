@@ -1,119 +1,130 @@
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
+import { ArrowLeft } from "lucide-react";
 import { allLessons } from "@/data/lessons";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 import { AudioPlayer } from "@/components/AudioPlayer";
-import { ArrowRight, BookOpen, CheckCircle2 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { WordPair } from "@/components/WordPair";
+import { PageIntro } from "@/components/PageIntro";
+import NotFound from "./NotFound";
+import { LessonItem } from "@/types/lesson";
+import { MicButton, PronunciationFeedback, usePronunciation } from "@/components/Pronunciation";
+import { isPronounceable } from "@/lib/pronunciation";
+import { readLessonProgress } from "@/lib/progress";
+import { count, itemsLabel, questionsWord } from "@/lib/arabic";
+import { MixedText } from "@/components/MixedText";
+
+/** One notebook line: the pair, listen, say it, and the correction under it */
+const LessonItemRow = ({ item, index }: { item: LessonItem; index: number }) => {
+  const canSay = isPronounceable(item.english);
+  const p = usePronunciation(item.english);
+  const showFeedback = p.listening || p.error || p.result;
+
+  return (
+    <li className="border-b border-rule px-4 py-4 last:border-b-0 sm:px-6 sm:py-5">
+      <div className="flex items-start gap-3 sm:gap-4">
+        <span className="tabular w-6 shrink-0 pt-1 text-sm text-muted-foreground">{index + 1}</span>
+        <WordPair english={item.english} arabic={item.arabic} transliteration={item.transliteration} size="lg" className="flex-1" />
+        <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
+          <AudioPlayer text={item.english} id={`word-${index}`} />
+          {canSay && p.supported && (
+            <MicButton listening={p.listening} onClick={p.check} label={`انطق: ${item.english}`} />
+          )}
+        </div>
+      </div>
+
+      {showFeedback && (
+        <div className="mt-3 flex gap-3 sm:gap-4">
+          <span className="w-6 shrink-0" aria-hidden />
+          <PronunciationFeedback result={p.result} error={p.error} listening={p.listening} className="flex-1" />
+        </div>
+      )}
+
+      {item.exampleSentence && (
+        <div className="mt-4 flex items-start gap-3 sm:gap-4">
+          <span className="w-6 shrink-0" aria-hidden />
+          <div className="flex-1 rounded-lg bg-background px-4 py-3">
+            <p className="mb-2 text-[13px] text-muted-foreground">مثال</p>
+            <WordPair english={item.exampleSentence.en} arabic={item.exampleSentence.ar} size="sm" />
+          </div>
+          <AudioPlayer text={item.exampleSentence.en} id={`example-${index}`} />
+        </div>
+      )}
+    </li>
+  );
+};
 
 const LessonPage = () => {
   const { lessonId } = useParams();
-  const navigate = useNavigate();
-  const lesson = allLessons.find((l) => l.id === lessonId);
+  const lessonIndex = allLessons.findIndex((l) => l.id === lessonId);
+  const lesson = allLessons[lessonIndex];
 
   if (!lesson) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold mb-4">الدرس غير موجود</h2>
-          <Button onClick={() => navigate("/")}>العودة للرئيسية</Button>
-        </div>
-      </div>
-    );
+    return <NotFound title="لم نجد هذا الدرس" />;
   }
 
-  const handleStartQuiz = () => {
-    navigate(`/quiz/${lessonId}`);
-  };
+  const next = allLessons[lessonIndex + 1];
+  const lastScore = readLessonProgress().find((p) => p.lessonId === lesson.id)?.quizScore;
+  const quizCount = lesson.quizzes?.length ?? 0;
 
   return (
-    <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="gradient-primary text-white py-6 px-4 shadow-strong">
-        <div className="container mx-auto max-w-4xl">
-          <Button
-            variant="ghost"
-            onClick={() => navigate("/")}
-            className="text-white hover:bg-white/20 mb-4"
-          >
-            <ArrowRight className="w-4 h-4 ml-2" />
-            العودة
-          </Button>
-          <div className="flex items-start gap-4">
-            <div className="w-16 h-16 rounded-xl bg-white/20 flex items-center justify-center">
-              <BookOpen className="w-8 h-8" />
-            </div>
-            <div>
-              <Badge variant="secondary" className="mb-2">
-                {lesson.category}
-              </Badge>
-              <h1 className="text-3xl font-black mb-1">{lesson.titleAr}</h1>
-              <p className="text-white/90 text-sm dir-ltr">{lesson.titleEn}</p>
-            </div>
-          </div>
-          <p className="mt-4 text-white/90">{lesson.descriptionAr}</p>
-        </div>
-      </header>
+    <div className="container max-w-3xl">
+      <PageIntro
+        back={{ to: "/lessons", label: "كل الدروس" }}
+        meta={
+          <>
+            الدرس <span className="tabular">{lessonIndex + 1}</span> من <span className="tabular">{allLessons.length}</span>
+            <span className="mx-2 text-border">|</span>
+            {lesson.category}
+          </>
+        }
+        title={lesson.titleAr}
+        description={<MixedText text={lesson.descriptionAr} />}
+        titleEn={lesson.titleEn}
+      />
 
-      {/* Main Content */}
-      <main className="container mx-auto max-w-4xl px-4 py-8">
-        <div className="space-y-4">
+      {/* The notebook page */}
+      <section aria-label="كلمات الدرس" className="overflow-hidden rounded-2xl border bg-card">
+        <div className="flex items-center justify-between border-b border-rule px-4 py-3 text-[13px] text-muted-foreground sm:px-6">
+          <span>{itemsLabel(lesson.items)}</span>
+          <span className="hidden sm:inline">استمع إلى الكلمة، ثم انطقها ليصحّحك التطبيق</span>
+        </div>
+        <ol>
           {lesson.items.map((item, index) => (
-            <Card
-              key={index}
-              className="p-6 gradient-card shadow-soft border-0 hover:shadow-medium transition-shadow duration-300"
-            >
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">
-                        {index + 1}
-                      </span>
-                      <h3 className="text-2xl font-bold dir-ltr">{item.english}</h3>
-                    </div>
-                    <p className="text-xl text-foreground mb-1">{item.arabic}</p>
-                    {item.transliteration && (
-                      <p className="text-sm text-muted-foreground dir-ltr italic">
-                        [{item.transliteration}]
-                      </p>
-                    )}
-                  </div>
-                  <AudioPlayer text={item.english} />
-                </div>
-
-                {item.exampleSentence && (
-                  <div className="mt-4 p-4 rounded-lg bg-muted/50 border-r-4 border-accent">
-                    <p className="text-sm text-muted-foreground mb-1">مثال:</p>
-                    <p className="font-medium dir-ltr mb-1">
-                      {item.exampleSentence.en}
-                    </p>
-                    <p className="text-muted-foreground">{item.exampleSentence.ar}</p>
-                  </div>
-                )}
-              </div>
-            </Card>
+            <LessonItemRow key={`${item.english}-${index}`} item={item} index={index} />
           ))}
-        </div>
+        </ol>
+      </section>
 
-        {/* Quiz Button */}
-        {lesson.quizzes && lesson.quizzes.length > 0 && (
-          <div className="mt-8 p-6 rounded-2xl gradient-card shadow-medium border-0 text-center">
-            <CheckCircle2 className="w-12 h-12 mx-auto mb-4 text-success" />
-            <h3 className="text-xl font-bold mb-2">اختبر معلوماتك!</h3>
-            <p className="text-muted-foreground mb-6">
-              أنهيت الدرس؟ حان وقت الاختبار لتثبيت المعلومات
+      {quizCount > 0 && (
+        <section className="mt-8 flex flex-col gap-5 rounded-2xl border bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="text-xl">اختبر نفسك</h2>
+            <p className="mt-1 text-ink-secondary">
+              {count(quizCount, questionsWord)} عن كلمات هذا الدرس، وتُحفظ نتيجتك على جهازك.
             </p>
-            <Button
-              size="lg"
-              className="gradient-primary text-white px-8 shadow-medium hover:shadow-strong transition-all duration-300"
-              onClick={handleStartQuiz}
-            >
-              ابدأ الاختبار ({lesson.quizzes.length} أسئلة)
-            </Button>
+            {typeof lastScore === "number" && (
+              <p className="mt-1 text-sm text-muted-foreground">
+                آخر نتيجة: <bdi dir="ltr" className="tabular">{Math.min(100, Math.round(lastScore))}%</bdi>
+              </p>
+            )}
           </div>
-        )}
-      </main>
+          <Button asChild size="lg" className="h-12 shrink-0 px-6 text-base">
+            <Link to={`/quiz/${lesson.id}`}>{typeof lastScore === "number" ? "أعد الاختبار" : "ابدأ الاختبار"}</Link>
+          </Button>
+        </section>
+      )}
+
+      {next && (
+        <Link
+          to={`/lesson/${next.id}`}
+          className="group mt-4 flex items-center justify-between gap-4 rounded-xl px-2 py-3 text-[15px] text-ink-secondary transition-colors duration-150 hover:text-foreground"
+        >
+          <span>
+            الدرس التالي: <span className="text-foreground">{next.titleAr}</span>
+          </span>
+          <ArrowLeft className="h-4 w-4 text-muted-foreground transition-transform duration-150 ease-out-soft group-hover:-translate-x-0.5" strokeWidth={1.5} />
+        </Link>
+      )}
     </div>
   );
 };

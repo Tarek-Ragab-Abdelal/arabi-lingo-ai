@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const comparativesLesson: Lesson = {
+  id: "comparatives",
+  titleAr: "المقارنة والتفضيل",
+  titleEn: "Comparatives and Superlatives",
+  category: "قواعد",
+  descriptionAr: "تعلم المقارنة بين شيئين واختيار الأفضل بين عدة أشياء",
+  icon: "TrendingUp",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "taller", arabic: "أطول", transliteration: "tol-er", exampleSentence: { en: "Ahmed is taller than Omar", ar: "أحمد أطول من عمر" } },
+    { english: "the tallest", arabic: "الأطول", transliteration: "thee tol-est", exampleSentence: { en: "Ahmed is the tallest in the class", ar: "أحمد الأطول في الفصل" } },
+    { english: "bigger", arabic: "أكبر", transliteration: "big-er", exampleSentence: { en: "Cairo is bigger than Alexandria", ar: "القاهرة أكبر من الإسكندرية" } },
+    { english: "the biggest", arabic: "الأكبر", transliteration: "thee big-est", exampleSentence: { en: "This is the biggest room in the house", ar: "هذه أكبر غرفة في البيت" } },
+    { english: "older than", arabic: "أكبر سناً من", transliteration: "ohl-der than", exampleSentence: { en: "My brother is older than me", ar: "أخي أكبر مني سناً" } },
+    { english: "hotter", arabic: "أشد حرارة", transliteration: "hot-er", exampleSentence: { en: "Aswan is hotter than Cairo in summer", ar: "أسوان أشد حرارة من القاهرة في الصيف" } },
+    { english: "easier", arabic: "أسهل", transliteration: "ee-zee-er", exampleSentence: { en: "This exercise is easier than the first one", ar: "هذا التمرين أسهل من الأول" } },
+    { english: "the happiest", arabic: "الأسعد", transliteration: "thee hap-ee-est", exampleSentence: { en: "Today is the happiest day of my life", ar: "اليوم هو أسعد يوم في حياتي" } },
+    { english: "more beautiful", arabic: "أجمل", transliteration: "mor byoo-ti-ful", exampleSentence: { en: "This dress is more beautiful than that one", ar: "هذا الفستان أجمل من ذاك" } },
+    { english: "the most beautiful", arabic: "الأجمل", transliteration: "thee mohst byoo-ti-ful", exampleSentence: { en: "It is the most beautiful city in the world", ar: "إنها أجمل مدينة في العالم" } },
+    { english: "more expensive", arabic: "أغلى", transliteration: "mor eks-pen-siv", exampleSentence: { en: "A car is more expensive than a bike", ar: "السيارة أغلى من الدراجة" } },
+    { english: "the most important", arabic: "الأهم", transliteration: "thee mohst im-por-tent", exampleSentence: { en: "Health is the most important thing", ar: "الصحة هي أهم شيء" } },
+    { english: "better", arabic: "أفضل", transliteration: "bet-er", exampleSentence: { en: "Your English is better than mine", ar: "لغتك الإنجليزية أفضل من لغتي" } },
+    { english: "the best", arabic: "الأفضل", transliteration: "thee best", exampleSentence: { en: "She is the best student in the class", ar: "هي أفضل طالبة في الفصل" } },
+    { english: "worse", arabic: "أسوأ", transliteration: "wurs", exampleSentence: { en: "The traffic is worse today than yesterday", ar: "الزحام اليوم أسوأ من أمس" } },
+    { english: "the worst", arabic: "الأسوأ", transliteration: "thee wurst", exampleSentence: { en: "This is the worst restaurant in town", ar: "هذا أسوأ مطعم في المدينة" } },
+    { english: "as tall as", arabic: "بنفس طول", transliteration: "az tol az", exampleSentence: { en: "Sara is as tall as her mother", ar: "سارة بطول أمها" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الصيغة الصحيحة: 'Ahmed is ___ than Omar'", options: ["tall", "taller", "tallest", "more tall"], correctAnswer: "taller" },
+    { id: "q2", questionAr: "اختر الصيغة الصحيحة لتعني 'إنها أجمل مدينة في العالم': 'It is the ___ city in the world'", options: ["beautiful", "more beautiful", "beautifullest", "most beautiful"], correctAnswer: "most beautiful" },
+    { id: "q3", questionAr: "اختر الصيغة الصحيحة: 'Your English is ___ than mine'", options: ["better", "good", "best", "gooder"], correctAnswer: "better" },
+    { id: "q4", questionAr: "ما معنى 'the worst'؟", options: ["الأفضل", "الأكبر", "الأسوأ", "الأجمل"], correctAnswer: "الأسوأ" },
+    { id: "q5", questionAr: "كيف تقول 'القاهرة أكبر من الإسكندرية' بالإنجليزية؟", options: ["Cairo is biger than Alexandria", "Cairo is bigger than Alexandria", "Cairo is more big than Alexandria", "Cairo is the biggest than Alexandria"], correctAnswer: "Cairo is bigger than Alexandria" },
+  ],
+};

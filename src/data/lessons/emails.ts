@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const emailsLesson: Lesson = {
+  id: "emails",
+  titleAr: "كتابة الرسائل الإلكترونية",
+  titleEn: "Writing Emails",
+  category: "محادثة مهنية",
+  descriptionAr: "تعلم العبارات المعتادة لبدء رسائل البريد الإلكتروني المهنية وإنهائها",
+  icon: "Mail",
+  color: "primary",
+  level: 4,
+  items: [
+    { english: "Dear Mr. Ahmed,", arabic: "السيد أحمد المحترم،", transliteration: "deer mis-ter ah-med", exampleSentence: { en: "Dear Ms. Khalil, thank you for your quick reply.", ar: "السيدة خليل المحترمة، شكرا على ردك السريع." } },
+    { english: "Dear Sir or Madam,", arabic: "السادة المحترمون،", transliteration: "deer sur or mad-am" },
+    { english: "Hi team,", arabic: "مرحبا يا فريق،", transliteration: "hy teem" },
+    { english: "I hope this email finds you well", arabic: "أتمنى أن تصلك هذه الرسالة وأنت بخير", transliteration: "ay hohp this ee-mayl fyndz yoo wel" },
+    { english: "I am writing to ask about the job vacancy", arabic: "أكتب إليكم للاستفسار عن الوظيفة الشاغرة", transliteration: "ay am ry-ting too ask a-bowt thee job vay-kan-see", exampleSentence: { en: "I am writing to ask about the job vacancy on your website.", ar: "أكتب إليكم للاستفسار عن الوظيفة الشاغرة المعلنة على موقعكم." } },
+    { english: "Thank you for your email", arabic: "شكرا على رسالتك", transliteration: "thank yoo for yor ee-mayl", exampleSentence: { en: "Thank you for your email about the meeting.", ar: "شكرا على رسالتك بخصوص الاجتماع." } },
+    { english: "Please find attached the report", arabic: "تجدون التقرير في المرفقات", transliteration: "pleez fynd a-tacht thee ree-port", exampleSentence: { en: "Please find attached my CV and cover letter.", ar: "تجدون في المرفقات سيرتي الذاتية وخطاب التقديم." } },
+    { english: "I would be grateful if you could send me the details", arabic: "سأكون ممتنا لو أرسلتم لي التفاصيل", transliteration: "ay wood bee grayt-ful if yoo kood send mee thee dee-taylz" },
+    { english: "Could you please confirm the meeting time?", arabic: "هل يمكنكم تأكيد موعد الاجتماع من فضلكم؟", transliteration: "kood yoo pleez kon-furm thee meet-ing tym", exampleSentence: { en: "Could you please confirm the meeting time by Thursday?", ar: "هل يمكنكم تأكيد موعد الاجتماع قبل يوم الخميس من فضلكم؟" } },
+    { english: "I'm following up on my previous email", arabic: "أتابع بخصوص رسالتي السابقة", transliteration: "aym fol-oh-ing up on my pree-vee-us ee-mayl" },
+    { english: "Sorry for the late reply", arabic: "أعتذر عن تأخري في الرد", transliteration: "sor-ee for thee layt ree-ply", exampleSentence: { en: "Sorry for the late reply, I was traveling last week.", ar: "أعتذر عن تأخري في الرد، كنت مسافرا الأسبوع الماضي." } },
+    { english: "As discussed in our meeting", arabic: "كما ناقشنا في اجتماعنا", transliteration: "az dis-kust in our meet-ing", exampleSentence: { en: "As discussed in our meeting, the project will start in May.", ar: "كما ناقشنا في اجتماعنا، سيبدأ المشروع في شهر مايو." } },
+    { english: "Please let me know if you have any questions", arabic: "يرجى إبلاغي إذا كانت لديكم أي أسئلة", transliteration: "pleez let mee noh if yoo hav en-ee kwes-chunz" },
+    { english: "I look forward to hearing from you", arabic: "أتطلع إلى ردكم", transliteration: "ay look for-werd too heer-ing from yoo", exampleSentence: { en: "Thank you for your time. I look forward to hearing from you.", ar: "شكرا على وقتكم. أتطلع إلى ردكم." } },
+    { english: "Best regards,", arabic: "مع أطيب التحيات،", transliteration: "best ree-gardz", exampleSentence: { en: "Best regards, Mona Adel, Sales Manager", ar: "مع أطيب التحيات، منى عادل، مديرة المبيعات" } },
+    { english: "Kind regards,", arabic: "مع خالص التحية،", transliteration: "kynd ree-gardz" },
+    { english: "Yours sincerely,", arabic: "وتفضلوا بقبول فائق الاحترام،", transliteration: "yorz sin-seer-lee" },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "ما معنى 'Please find attached'؟", options: ["تجدون في المرفقات", "يرجى الرد بسرعة", "أكتب إليكم بخصوص", "يرجى تأكيد الموعد"], correctAnswer: "تجدون في المرفقات" },
+    { id: "q2", questionAr: "أي عبارة تستخدم لإنهاء رسالة مهنية؟", options: ["Best regards,", "Dear Sir or Madam,", "I am writing to", "Hi team,"], correctAnswer: "Best regards," },
+    { id: "q3", questionAr: "كيف تقول 'أتطلع إلى ردكم' بالإنجليزية؟", options: ["I look forward to hearing from you", "I look at your reply", "I wait you to answer", "I hope you are fine"], correctAnswer: "I look forward to hearing from you" },
+    { id: "q4", questionAr: "ما معنى 'Sorry for the late reply'؟", options: ["أعتذر عن تأخري في الرد", "أعتذر عن الإزعاج", "أعتذر عن الخطأ", "أعتذر عن عدم الحضور"], correctAnswer: "أعتذر عن تأخري في الرد" },
+    { id: "q5", questionAr: "أكمل الجملة: I am writing ___ ask about the training course.", options: ["to", "for", "about", "that"], correctAnswer: "to" },
+  ],
+};

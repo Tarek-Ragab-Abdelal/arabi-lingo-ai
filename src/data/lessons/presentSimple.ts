@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const presentSimpleLesson: Lesson = {
+  id: "present-simple",
+  titleAr: "المضارع البسيط",
+  titleEn: "Present Simple",
+  category: "قواعد",
+  descriptionAr: "تعلم التعبير عن العادات والحقائق بالمضارع البسيط في الإثبات والنفي والسؤال",
+  icon: "Repeat",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "I work", arabic: "أنا أعمل", transliteration: "ay wurk", exampleSentence: { en: "I work in a bank", ar: "أعمل في بنك" } },
+    { english: "You live", arabic: "أنت تسكن", transliteration: "yoo liv", exampleSentence: { en: "You live in Cairo", ar: "أنت تسكن في القاهرة" } },
+    { english: "He works", arabic: "هو يعمل", transliteration: "hee wurks", exampleSentence: { en: "He works every day", ar: "يعمل كل يوم" } },
+    { english: "She drinks", arabic: "هي تشرب", transliteration: "shee drinks", exampleSentence: { en: "She drinks tea in the morning", ar: "تشرب الشاي في الصباح" } },
+    { english: "He goes", arabic: "هو يذهب", transliteration: "hee gohz", exampleSentence: { en: "He goes to school by bus", ar: "يذهب إلى المدرسة بالحافلة" } },
+    { english: "She watches", arabic: "هي تشاهد", transliteration: "shee woch-iz", exampleSentence: { en: "She watches TV at night", ar: "تشاهد التلفاز في الليل" } },
+    { english: "He studies", arabic: "هو يدرس", transliteration: "hee stud-eez", exampleSentence: { en: "He studies English at university", ar: "يدرس اللغة الإنجليزية في الجامعة" } },
+    { english: "She has", arabic: "هي لديها", transliteration: "shee haz", exampleSentence: { en: "She has two brothers", ar: "لديها أخوان" } },
+    { english: "We eat", arabic: "نحن نأكل", transliteration: "wee eet", exampleSentence: { en: "We eat dinner at eight", ar: "نتناول العشاء في الساعة الثامنة" } },
+    { english: "They play", arabic: "هم يلعبون", transliteration: "thay play", exampleSentence: { en: "They play soccer on Fridays", ar: "يلعبون كرة القدم أيام الجمعة" } },
+    { english: "I don't like", arabic: "أنا لا أحب", transliteration: "ay dohnt lyk", exampleSentence: { en: "I don't like coffee", ar: "لا أحب القهوة" } },
+    { english: "He doesn't work", arabic: "هو لا يعمل", transliteration: "hee duz-ent wurk", exampleSentence: { en: "He doesn't work on Friday", ar: "لا يعمل يوم الجمعة" } },
+    { english: "They don't speak", arabic: "هم لا يتحدثون", transliteration: "thay dohnt speek", exampleSentence: { en: "They don't speak French", ar: "لا يتحدثون الفرنسية" } },
+    { english: "Do you work?", arabic: "هل تعمل؟", transliteration: "doo yoo wurk", exampleSentence: { en: "Do you work in Cairo?", ar: "هل تعمل في القاهرة؟" } },
+    { english: "Does she speak?", arabic: "هل تتحدث هي؟", transliteration: "duz shee speek", exampleSentence: { en: "Does she speak Arabic?", ar: "هل تتحدث العربية؟" } },
+    { english: "Yes, I do", arabic: "نعم (إجابة قصيرة)", transliteration: "yes, ay doo", exampleSentence: { en: "Do you like tea? Yes, I do.", ar: "هل تحب الشاي؟ نعم، أحبه." } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الفعل الصحيح: 'She ___ to work every day'", options: ["go", "goes", "going", "gos"], correctAnswer: "goes" },
+    { id: "q2", questionAr: "اختر الفعل الصحيح: 'He ___ English at university'", options: ["study", "studys", "studying", "studies"], correctAnswer: "studies" },
+    { id: "q3", questionAr: "اختر الكلمة الصحيحة: 'I ___ like coffee'", options: ["don't", "doesn't", "isn't", "not"], correctAnswer: "don't" },
+    { id: "q4", questionAr: "ما معنى 'She watches TV at night'؟", options: ["شاهدت التلفاز في الليل", "ستشاهد التلفاز في الليل", "تشاهد التلفاز في الليل", "تشاهد التلفاز الآن"], correctAnswer: "تشاهد التلفاز في الليل" },
+    { id: "q5", questionAr: "كيف تقول 'هو لا يعمل يوم الجمعة' بالإنجليزية؟", options: ["He don't work on Friday", "He doesn't works on Friday", "He not work on Friday", "He doesn't work on Friday"], correctAnswer: "He doesn't work on Friday" },
+  ],
+};

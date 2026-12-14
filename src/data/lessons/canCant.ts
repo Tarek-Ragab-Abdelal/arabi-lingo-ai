@@ -1,0 +1,36 @@
+import { Lesson } from "@/types/lesson";
+
+export const canCantLesson: Lesson = {
+  id: "can-cant",
+  titleAr: "القدرة can و can't",
+  titleEn: "Can and Can't",
+  category: "قواعد",
+  descriptionAr: "تعلم استخدام can و can't للتعبير عن القدرة وطلب المساعدة والإذن",
+  icon: "Dumbbell",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "I can swim", arabic: "أستطيع السباحة", transliteration: "ay kan swim", exampleSentence: { en: "I can swim very well", ar: "أستطيع السباحة جيداً جداً" } },
+    { english: "She can drive", arabic: "تستطيع القيادة", transliteration: "shee kan dryv", exampleSentence: { en: "She can drive a car", ar: "تستطيع قيادة السيارة" } },
+    { english: "He can speak English", arabic: "يستطيع التحدث بالإنجليزية", transliteration: "hee kan speek ing-lish", exampleSentence: { en: "He can speak English and French", ar: "يستطيع التحدث بالإنجليزية والفرنسية" } },
+    { english: "We can help", arabic: "نستطيع المساعدة", transliteration: "wee kan help", exampleSentence: { en: "We can help you tomorrow", ar: "نستطيع مساعدتك غداً" } },
+    { english: "They can cook", arabic: "يستطيعون الطبخ", transliteration: "thay kan kook", exampleSentence: { en: "They can cook Egyptian food", ar: "يستطيعون طبخ الطعام المصري" } },
+    { english: "I can't swim", arabic: "لا أستطيع السباحة", transliteration: "ay kant swim", exampleSentence: { en: "I can't swim in deep water", ar: "لا أستطيع السباحة في المياه العميقة" } },
+    { english: "He can't come", arabic: "لا يستطيع المجيء", transliteration: "hee kant kum", exampleSentence: { en: "He can't come today, he is sick", ar: "لا يستطيع المجيء اليوم، فهو مريض" } },
+    { english: "She can't hear you", arabic: "لا تستطيع سماعك", transliteration: "shee kant heer yoo", exampleSentence: { en: "Speak louder, she can't hear you", ar: "تكلم بصوت أعلى، فهي لا تستطيع سماعك" } },
+    { english: "cannot", arabic: "لا يستطيع (الصيغة الكاملة)", transliteration: "kan-not", exampleSentence: { en: "I cannot find my keys", ar: "لا أستطيع إيجاد مفاتيحي" } },
+    { english: "Can you swim?", arabic: "هل تستطيع السباحة؟", transliteration: "kan yoo swim", exampleSentence: { en: "Can you swim? Yes, I can.", ar: "هل تستطيع السباحة؟ نعم، أستطيع." } },
+    { english: "Can you help me?", arabic: "هل يمكنك مساعدتي؟", transliteration: "kan yoo help mee", exampleSentence: { en: "Can you help me with this bag?", ar: "هل يمكنك مساعدتي في حمل هذه الحقيبة؟" } },
+    { english: "Can I sit here?", arabic: "هل يمكنني الجلوس هنا؟", transliteration: "kan ay sit heer", exampleSentence: { en: "Excuse me, can I sit here?", ar: "عفواً، هل يمكنني الجلوس هنا؟" } },
+    { english: "Yes, I can", arabic: "نعم، أستطيع", transliteration: "yes, ay kan", exampleSentence: { en: "Can you read Arabic? Yes, I can.", ar: "هل تستطيع قراءة العربية؟ نعم، أستطيع." } },
+    { english: "No, I can't", arabic: "لا، لا أستطيع", transliteration: "noh, ay kant", exampleSentence: { en: "Can you play the piano? No, I can't.", ar: "هل تستطيع العزف على البيانو؟ لا، لا أستطيع." } },
+    { english: "What can you do?", arabic: "ماذا تستطيع أن تفعل؟", transliteration: "wut kan yoo doo", exampleSentence: { en: "What can you do with a computer?", ar: "ماذا تستطيع أن تفعل بالحاسوب؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الصيغة الصحيحة: 'She can ___ three languages'", options: ["speaks", "speak", "speaking", "to speak"], correctAnswer: "speak" },
+    { id: "q2", questionAr: "أكمل السؤال: '___ you help me, please?'", options: ["Does", "Are", "Can", "Is"], correctAnswer: "Can" },
+    { id: "q3", questionAr: "أكمل الإجابة: 'Can you swim? No, I ___'", options: ["don't can", "not can", "am not", "can't"], correctAnswer: "can't" },
+    { id: "q4", questionAr: "ما معنى 'He can't come today'؟", options: ["لا يستطيع المجيء اليوم", "يستطيع المجيء اليوم", "لم يأتِ اليوم", "سيأتي اليوم"], correctAnswer: "لا يستطيع المجيء اليوم" },
+    { id: "q5", questionAr: "كيف تقول 'هل يمكنني الجلوس هنا؟' بالإنجليزية؟", options: ["Can I to sit here?", "Can I sit here?", "Can I sitting here?", "Do I can sit here?"], correctAnswer: "Can I sit here?" },
+  ],
+};

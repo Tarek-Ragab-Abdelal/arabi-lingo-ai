@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const houseRoomsLesson: Lesson = {
+  id: "house-rooms",
+  titleAr: "البيت والغرف والأثاث",
+  titleEn: "House, Rooms and Furniture",
+  category: "مفردات",
+  descriptionAr: "تعلم أسماء غرف البيت وقطع الأثاث الأساسية",
+  icon: "Sofa",
+  color: "primary",
+  level: 1,
+  items: [
+    { english: "House", arabic: "البيت", transliteration: "hows", exampleSentence: { en: "Our house is near the school.", ar: "بيتنا قريب من المدرسة." } },
+    { english: "Apartment", arabic: "الشقة", transliteration: "a-part-ment", exampleSentence: { en: "I live in a small apartment in Cairo.", ar: "أسكن في شقة صغيرة في القاهرة." } },
+    { english: "Room", arabic: "الغرفة", transliteration: "room" },
+    { english: "Bedroom", arabic: "غرفة النوم", transliteration: "bed-room", exampleSentence: { en: "The apartment has two bedrooms.", ar: "في الشقة غرفتا نوم." } },
+    { english: "Living room", arabic: "غرفة المعيشة", transliteration: "liv-ing room", exampleSentence: { en: "We watch TV in the living room.", ar: "نشاهد التلفاز في غرفة المعيشة." } },
+    { english: "Kitchen", arabic: "المطبخ", transliteration: "kich-en", exampleSentence: { en: "My mother is in the kitchen.", ar: "أمي في المطبخ." } },
+    { english: "Bathroom", arabic: "الحمام", transliteration: "bath-room", exampleSentence: { en: "The bathroom is next to the kitchen.", ar: "الحمام بجانب المطبخ." } },
+    { english: "Door", arabic: "الباب", transliteration: "dor", exampleSentence: { en: "Close the door, please.", ar: "أغلق الباب من فضلك." } },
+    { english: "Window", arabic: "النافذة", transliteration: "win-doh" },
+    { english: "Bed", arabic: "السرير", transliteration: "bed" },
+    { english: "Table", arabic: "الطاولة", transliteration: "tay-bel", exampleSentence: { en: "The keys are on the table.", ar: "المفاتيح على الطاولة." } },
+    { english: "Chair", arabic: "الكرسي", transliteration: "chair" },
+    { english: "Sofa", arabic: "الأريكة", transliteration: "soh-fa" },
+    { english: "Closet", arabic: "خزانة الملابس", transliteration: "kloz-et" },
+    { english: "Fridge", arabic: "الثلاجة", transliteration: "frij", exampleSentence: { en: "The milk is in the fridge.", ar: "الحليب في الثلاجة." } },
+    { english: "Stairs", arabic: "الدرج", transliteration: "stairz" },
+    { english: "Balcony", arabic: "الشرفة", transliteration: "bal-ko-nee" },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تقول 'المطبخ' بالإنجليزية؟", options: ["Kitchen", "Bedroom", "Bathroom", "Balcony"], correctAnswer: "Kitchen" },
+    { id: "q2", questionAr: "ما معنى 'Bedroom'؟", options: ["غرفة النوم", "غرفة المعيشة", "الحمام", "المطبخ"], correctAnswer: "غرفة النوم" },
+    { id: "q3", questionAr: "كيف تقول 'النافذة' بالإنجليزية؟", options: ["Window", "Door", "Wall", "Stairs"], correctAnswer: "Window" },
+    { id: "q4", questionAr: "ما معنى 'Fridge'؟", options: ["الثلاجة", "الأريكة", "السرير", "الكرسي"], correctAnswer: "الثلاجة" },
+    { id: "q5", questionAr: "أكمل الجملة: 'My mother cooks in the ___.'", options: ["kitchen", "bedroom", "balcony", "stairs"], correctAnswer: "kitchen" },
+  ],
+};

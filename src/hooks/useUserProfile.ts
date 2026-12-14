@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 
 export interface UserProfile {
+  /** Empty when the learner skipped onboarding */
   name: string;
-  age: number;
+  age?: number;
 }
 
 const STORAGE_KEY = "user-profile";

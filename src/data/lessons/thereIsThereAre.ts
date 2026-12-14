@@ -1,0 +1,36 @@
+import { Lesson } from "@/types/lesson";
+
+export const thereIsThereAreLesson: Lesson = {
+  id: "there-is-there-are",
+  titleAr: "صيغة يوجد",
+  titleEn: "There is, There are",
+  category: "قواعد",
+  descriptionAr: "تعلم استخدام There is و There are للحديث عن وجود الأشياء في مكان ما",
+  icon: "Box",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "There is", arabic: "يوجد (للمفرد)", transliteration: "ther iz", exampleSentence: { en: "There is a bank near my house", ar: "يوجد بنك قرب بيتي" } },
+    { english: "There are", arabic: "يوجد (للجمع)", transliteration: "ther ar", exampleSentence: { en: "There are two bedrooms in the apartment", ar: "توجد غرفتا نوم في الشقة" } },
+    { english: "There's", arabic: "يوجد (صيغة مختصرة)", transliteration: "therz", exampleSentence: { en: "There's a café on the corner", ar: "يوجد مقهى عند الزاوية" } },
+    { english: "There is a book", arabic: "يوجد كتاب", transliteration: "ther iz a book", exampleSentence: { en: "There is a book on the desk", ar: "يوجد كتاب على المكتب" } },
+    { english: "There are some apples", arabic: "يوجد بعض التفاح", transliteration: "ther ar sum ap-elz", exampleSentence: { en: "There are some apples in the fridge", ar: "يوجد بعض التفاح في الثلاجة" } },
+    { english: "There is some water", arabic: "يوجد بعض الماء", transliteration: "ther iz sum wo-ter", exampleSentence: { en: "There is some water in the bottle", ar: "يوجد بعض الماء في الزجاجة" } },
+    { english: "There are a lot of people", arabic: "يوجد الكثير من الناس", transliteration: "ther ar a lot ov pee-pel", exampleSentence: { en: "There are a lot of people in the market", ar: "يوجد الكثير من الناس في السوق" } },
+    { english: "There isn't", arabic: "لا يوجد (للمفرد)", transliteration: "ther iz-ent", exampleSentence: { en: "There isn't a hospital in the village", ar: "لا يوجد مستشفى في القرية" } },
+    { english: "There aren't", arabic: "لا يوجد (للجمع)", transliteration: "ther arnt", exampleSentence: { en: "There aren't any chairs in the room", ar: "لا توجد كراسٍ في الغرفة" } },
+    { english: "There isn't any milk", arabic: "لا يوجد حليب", transliteration: "ther iz-ent en-ee milk", exampleSentence: { en: "There isn't any milk in the fridge", ar: "لا يوجد حليب في الثلاجة" } },
+    { english: "Is there a bank?", arabic: "هل يوجد بنك؟", transliteration: "iz ther a bank", exampleSentence: { en: "Is there a bank near here?", ar: "هل يوجد بنك قريب من هنا؟" } },
+    { english: "Are there any shops?", arabic: "هل توجد محلات؟", transliteration: "ar ther en-ee shops", exampleSentence: { en: "Are there any shops in this street?", ar: "هل توجد محلات في هذا الشارع؟" } },
+    { english: "Yes, there is", arabic: "نعم، يوجد", transliteration: "yes, ther iz", exampleSentence: { en: "Is there a pharmacy here? Yes, there is.", ar: "هل توجد صيدلية هنا؟ نعم، توجد." } },
+    { english: "No, there aren't", arabic: "لا، لا يوجد", transliteration: "noh, ther arnt", exampleSentence: { en: "Are there any taxis? No, there aren't.", ar: "هل توجد سيارات أجرة؟ لا، لا توجد." } },
+    { english: "How many students are there?", arabic: "كم طالباً يوجد؟", transliteration: "how men-ee stoo-dents ar ther", exampleSentence: { en: "How many students are there in the class?", ar: "كم طالباً في الفصل؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "أكمل الجملة: '___ a hospital near my house'", options: ["There are", "There is", "There have", "It have"], correctAnswer: "There is" },
+    { id: "q2", questionAr: "أكمل الجملة: 'There ___ three bedrooms in our apartment'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
+    { id: "q3", questionAr: "أكمل السؤال: '___ there any shops in this street?'", options: ["Is", "Do", "Have", "Are"], correctAnswer: "Are" },
+    { id: "q4", questionAr: "ما معنى 'There isn't any milk'؟", options: ["لا يوجد حليب", "يوجد حليب", "هل يوجد حليب؟", "يوجد الكثير من الحليب"], correctAnswer: "لا يوجد حليب" },
+    { id: "q5", questionAr: "كيف تقول 'هل يوجد بنك قريب من هنا؟' بالإنجليزية؟", options: ["Are there a bank near here?", "Is it a bank near here?", "Is there a bank near here?", "Does there a bank near here?"], correctAnswer: "Is there a bank near here?" },
+  ],
+};

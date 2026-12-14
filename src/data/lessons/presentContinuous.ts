@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const presentContinuousLesson: Lesson = {
+  id: "present-continuous",
+  titleAr: "المضارع المستمر",
+  titleEn: "Present Continuous",
+  category: "قواعد",
+  descriptionAr: "تعلم وصف ما يحدث الآن باستخدام المضارع المستمر",
+  icon: "Activity",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "I am working", arabic: "أنا أعمل الآن", transliteration: "ay am wurk-ing", exampleSentence: { en: "I am working now", ar: "أنا أعمل الآن" } },
+    { english: "You are reading", arabic: "أنت تقرأ", transliteration: "yoo ar reed-ing", exampleSentence: { en: "You are reading a good book", ar: "أنت تقرأ كتاباً جيداً" } },
+    { english: "He is sleeping", arabic: "هو نائم", transliteration: "hee iz sleep-ing", exampleSentence: { en: "He is sleeping in his room", ar: "إنه نائم في غرفته" } },
+    { english: "She is cooking", arabic: "هي تطبخ", transliteration: "shee iz kook-ing", exampleSentence: { en: "She is cooking dinner", ar: "إنها تطبخ العشاء" } },
+    { english: "It is raining", arabic: "إنها تمطر", transliteration: "it iz rayn-ing", exampleSentence: { en: "Take an umbrella, it is raining", ar: "خذ مظلة، إنها تمطر" } },
+    { english: "We are waiting", arabic: "نحن ننتظر", transliteration: "wee ar wayt-ing", exampleSentence: { en: "We are waiting for the bus", ar: "ننتظر الحافلة" } },
+    { english: "They are playing", arabic: "هم يلعبون", transliteration: "thay ar play-ing", exampleSentence: { en: "The children are playing in the garden", ar: "الأطفال يلعبون في الحديقة" } },
+    { english: "I'm writing", arabic: "أنا أكتب", transliteration: "aym ryt-ing", exampleSentence: { en: "I'm writing an email", ar: "أكتب رسالة إلكترونية" } },
+    { english: "She's running", arabic: "هي تركض", transliteration: "sheez run-ing", exampleSentence: { en: "She's running in the park", ar: "إنها تركض في الحديقة" } },
+    { english: "He's sitting", arabic: "هو جالس", transliteration: "heez sit-ing", exampleSentence: { en: "He's sitting next to me", ar: "إنه جالس بجانبي" } },
+    { english: "I'm not working", arabic: "أنا لا أعمل الآن", transliteration: "aym not wurk-ing", exampleSentence: { en: "I'm not working today", ar: "لا أعمل اليوم" } },
+    { english: "She isn't listening", arabic: "هي لا تستمع", transliteration: "shee iz-ent lis-en-ing", exampleSentence: { en: "She isn't listening to me", ar: "إنها لا تستمع إلي" } },
+    { english: "They aren't watching", arabic: "هم لا يشاهدون", transliteration: "thay arnt woch-ing", exampleSentence: { en: "They aren't watching TV", ar: "إنهم لا يشاهدون التلفاز" } },
+    { english: "Are you listening?", arabic: "هل تستمع؟", transliteration: "ar yoo lis-en-ing", exampleSentence: { en: "Are you listening to me?", ar: "هل تستمع إلي؟" } },
+    { english: "Is he working?", arabic: "هل يعمل الآن؟", transliteration: "iz hee wurk-ing", exampleSentence: { en: "Is he working at the moment?", ar: "هل يعمل في هذه اللحظة؟" } },
+    { english: "What are you doing?", arabic: "ماذا تفعل؟", transliteration: "wut ar yoo doo-ing", exampleSentence: { en: "What are you doing now?", ar: "ماذا تفعل الآن؟" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الفعل الصحيح: 'Look, it ___ raining now'", options: ["is", "are", "am", "be"], correctAnswer: "is" },
+    { id: "q2", questionAr: "اختر الفعل الصحيح: 'They ___ playing soccer now'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
+    { id: "q3", questionAr: "اختر الصيغة الصحيحة: 'She is ___ dinner now'", options: ["cook", "cooks", "cooked", "cooking"], correctAnswer: "cooking" },
+    { id: "q4", questionAr: "ما معنى 'What are you doing?'؟", options: ["ماذا فعلت؟", "ماذا تفعل؟", "أين تعمل؟", "ماذا تريد؟"], correctAnswer: "ماذا تفعل؟" },
+    { id: "q5", questionAr: "كيف تقول 'أنا لا أعمل الآن' بالإنجليزية؟", options: ["I'm not working now", "I don't working now", "I not working now", "I'm not work now"], correctAnswer: "I'm not working now" },
+  ],
+};

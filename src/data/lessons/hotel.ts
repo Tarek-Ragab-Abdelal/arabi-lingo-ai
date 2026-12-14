@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const hotelLesson: Lesson = {
+  id: "hotel",
+  titleAr: "في الفندق",
+  titleEn: "At the Hotel",
+  category: "محادثة",
+  descriptionAr: "تعلم العبارات التي تحتاجها عند تسجيل الوصول في الفندق وطلب الخدمات وتسجيل المغادرة",
+  icon: "Hotel",
+  color: "primary",
+  level: 4,
+  items: [
+    { english: "I have a reservation under the name Salem", arabic: "لدي حجز باسم سالم", transliteration: "ay hav a rez-er-vay-shun un-der thee naym sa-lem", exampleSentence: { en: "Good evening. I have a reservation under the name Salem for three nights.", ar: "مساء الخير. لدي حجز باسم سالم لثلاث ليال." } },
+    { english: "Do you have any rooms available tonight?", arabic: "هل لديكم غرف متاحة الليلة؟", transliteration: "doo yoo hav en-ee roomz a-vay-la-bul too-nyt" },
+    { english: "I'd like a double room", arabic: "أريد غرفة بسرير مزدوج", transliteration: "ayd lyk a dub-ul room", exampleSentence: { en: "I'd like a double room with a sea view.", ar: "أريد غرفة بسرير مزدوج مطلة على البحر." } },
+    { english: "A single room for two nights", arabic: "غرفة لشخص واحد لليلتين", transliteration: "a sing-gul room for too nyts" },
+    { english: "Is breakfast included?", arabic: "هل الإفطار مشمول؟", transliteration: "iz brek-fast in-kloo-ded", exampleSentence: { en: "Is breakfast included in the price?", ar: "هل الإفطار مشمول في السعر؟" } },
+    { english: "What time is check-in?", arabic: "متى موعد تسجيل الوصول؟", transliteration: "wut tym iz chek-in" },
+    { english: "What time is check-out?", arabic: "متى موعد تسجيل المغادرة؟", transliteration: "wut tym iz chek-owt", exampleSentence: { en: "What time is check-out? It's at twelve noon.", ar: "متى موعد تسجيل المغادرة؟ في الساعة الثانية عشرة ظهرا." } },
+    { english: "Could I have a late check-out?", arabic: "هل يمكنني تأخير موعد المغادرة؟", transliteration: "kood ay hav a layt chek-owt" },
+    { english: "What's the Wi-Fi password?", arabic: "ما كلمة مرور الواي فاي؟", transliteration: "wuts thee wy-fy pas-wurd", exampleSentence: { en: "What's the Wi-Fi password? It's on the card in your room.", ar: "ما كلمة مرور الواي فاي؟ إنها مكتوبة على البطاقة في غرفتك." } },
+    { english: "The air conditioning isn't working", arabic: "المكيف لا يعمل", transliteration: "thee er kon-dish-un-ing iz-ent wur-king", exampleSentence: { en: "Excuse me, the air conditioning in room 305 isn't working.", ar: "عفوا، المكيف في الغرفة 305 لا يعمل." } },
+    { english: "Could I have some extra towels, please?", arabic: "هل يمكنني الحصول على مناشف إضافية من فضلك؟", transliteration: "kood ay hav sum eks-tra tow-elz, pleez" },
+    { english: "Could you clean my room, please?", arabic: "هل يمكنكم تنظيف غرفتي من فضلكم؟", transliteration: "kood yoo kleen my room, pleez" },
+    { english: "I'd like a wake-up call at 6 a.m.", arabic: "أريد مكالمة إيقاظ في الساعة 6 صباحا", transliteration: "ayd lyk a wayk-up kol at siks ay em" },
+    { english: "I've lost my room key", arabic: "لقد أضعت مفتاح غرفتي", transliteration: "ayv lost my room kee", exampleSentence: { en: "I'm sorry, I've lost my room key. Can I get a new one?", ar: "أنا آسف، لقد أضعت مفتاح غرفتي. هل يمكنني الحصول على مفتاح جديد؟" } },
+    { english: "Can I leave my luggage here?", arabic: "هل يمكنني ترك أمتعتي هنا؟", transliteration: "kan ay leev my lug-ij heer", exampleSentence: { en: "My flight is at night. Can I leave my luggage here after check-out?", ar: "رحلتي في الليل. هل يمكنني ترك أمتعتي هنا بعد تسجيل المغادرة؟" } },
+    { english: "Is there a pool in the hotel?", arabic: "هل يوجد مسبح في الفندق؟", transliteration: "iz ther a pool in thee hoh-tel" },
+    { english: "I'd like to check out, please", arabic: "أود تسجيل المغادرة من فضلك", transliteration: "ayd lyk too chek owt, pleez", exampleSentence: { en: "I'd like to check out, please. Here is my key.", ar: "أود تسجيل المغادرة من فضلك. هذا مفتاحي." } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تقول 'لدي حجز' بالإنجليزية؟", options: ["I have a reservation", "I have a room", "I have a key", "I have a ticket"], correctAnswer: "I have a reservation" },
+    { id: "q2", questionAr: "ما معنى 'Is breakfast included?'؟", options: ["هل الإفطار مشمول؟", "متى موعد الإفطار؟", "أين مطعم الإفطار؟", "هل الإفطار لذيذ؟"], correctAnswer: "هل الإفطار مشمول؟" },
+    { id: "q3", questionAr: "ما معنى 'check-out'؟", options: ["تسجيل المغادرة", "تسجيل الوصول", "تنظيف الغرفة", "حجز الغرفة"], correctAnswer: "تسجيل المغادرة" },
+    { id: "q4", questionAr: "كيف تقول 'المكيف لا يعمل' بالإنجليزية؟", options: ["The air conditioning isn't working", "The air conditioning is too cold", "The heater isn't working", "The light isn't working"], correctAnswer: "The air conditioning isn't working" },
+    { id: "q5", questionAr: "ما معنى 'a double room'؟", options: ["غرفة بسرير مزدوج", "غرفة لشخص واحد", "غرفتان", "غرفة كبيرة جدا"], correctAnswer: "غرفة بسرير مزدوج" },
+  ],
+};

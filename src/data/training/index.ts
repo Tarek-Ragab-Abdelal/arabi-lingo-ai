@@ -2,21 +2,23 @@ import { TrainingParagraph } from "@/types/lesson";
 import { beginnerParagraphs } from "./beginner";
 import { intermediateParagraphs } from "./intermediate";
 import { advancedParagraphs } from "./advanced";
+import { moreParagraphs } from "./more";
 
 // All training paragraphs organized by level
 export const allTrainingParagraphs: TrainingParagraph[] = [
   ...beginnerParagraphs,
   ...intermediateParagraphs,
   ...advancedParagraphs,
-];
+  ...moreParagraphs,
+].sort((a, b) => a.level - b.level);
 
 // Organize by level for easy access
 export const trainingByLevel = {
-  1: beginnerParagraphs.filter(p => p.level === 1),
-  2: intermediateParagraphs.filter(p => p.level === 2),
-  3: advancedParagraphs.filter(p => p.level === 3),
-  4: advancedParagraphs.filter(p => p.level === 4),
-  5: advancedParagraphs.filter(p => p.level === 5),
+  1: allTrainingParagraphs.filter(p => p.level === 1),
+  2: allTrainingParagraphs.filter(p => p.level === 2),
+  3: allTrainingParagraphs.filter(p => p.level === 3),
+  4: allTrainingParagraphs.filter(p => p.level === 4),
+  5: allTrainingParagraphs.filter(p => p.level === 5),
 };
 
 // Organize by category
@@ -31,3 +33,4 @@ export const trainingByCategory = {
 export { beginnerParagraphs } from "./beginner";
 export { intermediateParagraphs } from "./intermediate";
 export { advancedParagraphs } from "./advanced";
+export { moreParagraphs } from "./more";

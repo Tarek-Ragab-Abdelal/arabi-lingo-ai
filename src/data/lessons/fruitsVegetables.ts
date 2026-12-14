@@ -1,0 +1,38 @@
+import { Lesson } from "@/types/lesson";
+
+export const fruitsVegetablesLesson: Lesson = {
+  id: "fruits-vegetables",
+  titleAr: "الفواكه والخضروات",
+  titleEn: "Fruits and Vegetables",
+  category: "مفردات",
+  descriptionAr: "تعلم أسماء الفواكه والخضروات الشائعة في السوق والمطبخ",
+  icon: "Apple",
+  color: "primary",
+  level: 1,
+  items: [
+    { english: "Fruit", arabic: "الفاكهة", transliteration: "froot", exampleSentence: { en: "I eat fruit every day.", ar: "آكل الفاكهة كل يوم." } },
+    { english: "Vegetables", arabic: "الخضروات", transliteration: "vej-ta-bulz", exampleSentence: { en: "Vegetables are good for you.", ar: "الخضروات مفيدة لك." } },
+    { english: "Apple", arabic: "التفاحة", transliteration: "ap-el", exampleSentence: { en: "This apple is red.", ar: "هذه التفاحة حمراء." } },
+    { english: "Banana", arabic: "الموزة", transliteration: "ba-na-na", exampleSentence: { en: "I eat a banana every morning.", ar: "آكل موزة كل صباح." } },
+    { english: "Orange", arabic: "البرتقالة", transliteration: "or-inj", exampleSentence: { en: "I drink orange juice in the morning.", ar: "أشرب عصير البرتقال في الصباح." } },
+    { english: "Grapes", arabic: "العنب", transliteration: "grayps" },
+    { english: "Mango", arabic: "المانجو", transliteration: "mang-goh", exampleSentence: { en: "Egyptian mangoes are very sweet.", ar: "المانجو المصري حلو جدا." } },
+    { english: "Watermelon", arabic: "البطيخ", transliteration: "waw-ter-mel-on" },
+    { english: "Dates", arabic: "التمر", transliteration: "dayts", exampleSentence: { en: "We eat dates in Ramadan.", ar: "نأكل التمر في رمضان." } },
+    { english: "Strawberry", arabic: "الفراولة", transliteration: "straw-ber-ee" },
+    { english: "Tomato", arabic: "الطماطم", transliteration: "ta-may-toh", exampleSentence: { en: "Tomatoes are cheap today.", ar: "الطماطم رخيصة اليوم." } },
+    { english: "Potato", arabic: "البطاطس", transliteration: "pa-tay-toh" },
+    { english: "Onion", arabic: "البصل", transliteration: "un-yun" },
+    { english: "Garlic", arabic: "الثوم", transliteration: "gar-lik" },
+    { english: "Cucumber", arabic: "الخيار", transliteration: "kyoo-kum-ber", exampleSentence: { en: "I make a salad with cucumber and tomato.", ar: "أعد سلطة بالخيار والطماطم." } },
+    { english: "Carrot", arabic: "الجزر", transliteration: "ka-rot" },
+    { english: "Lemon", arabic: "الليمون", transliteration: "lem-on" },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "كيف تقول 'التفاحة' بالإنجليزية؟", options: ["Apple", "Orange", "Banana", "Mango"], correctAnswer: "Apple" },
+    { id: "q2", questionAr: "ما معنى 'Onion'؟", options: ["البصل", "الثوم", "الجزر", "البطاطس"], correctAnswer: "البصل" },
+    { id: "q3", questionAr: "كيف تقول 'البطيخ' بالإنجليزية؟", options: ["Watermelon", "Strawberry", "Grapes", "Lemon"], correctAnswer: "Watermelon" },
+    { id: "q4", questionAr: "ما معنى 'Cucumber'؟", options: ["الخيار", "الطماطم", "الليمون", "العنب"], correctAnswer: "الخيار" },
+    { id: "q5", questionAr: "أي كلمة من الخضروات وليست من الفواكه؟", options: ["Carrot", "Banana", "Dates", "Grapes"], correctAnswer: "Carrot" },
+  ],
+};

@@ -1,0 +1,37 @@
+import { Lesson } from "@/types/lesson";
+
+export const pluralsLesson: Lesson = {
+  id: "plurals",
+  titleAr: "الجمع",
+  titleEn: "Plurals",
+  category: "قواعد",
+  descriptionAr: "تعلم تكوين جمع الأسماء المنتظمة وأشهر الجموع الشاذة",
+  icon: "Layers",
+  color: "primary",
+  level: 2,
+  items: [
+    { english: "one book, two books", arabic: "كتاب، كتابان", transliteration: "wun book, too books", exampleSentence: { en: "I have two books", ar: "عندي كتابان" } },
+    { english: "one car, three cars", arabic: "سيارة، ثلاث سيارات", transliteration: "wun kar, three karz", exampleSentence: { en: "My family has three cars", ar: "لدى عائلتي ثلاث سيارات" } },
+    { english: "one box, two boxes", arabic: "صندوق، صندوقان", transliteration: "wun boks, too bok-siz", exampleSentence: { en: "These boxes are heavy", ar: "هذه الصناديق ثقيلة" } },
+    { english: "one bus, two buses", arabic: "حافلة، حافلتان", transliteration: "wun bus, too bus-iz", exampleSentence: { en: "Two buses go to the airport", ar: "تذهب حافلتان إلى المطار" } },
+    { english: "one watch, two watches", arabic: "ساعة يد، ساعتان", transliteration: "wun woch, too woch-iz", exampleSentence: { en: "He sells watches", ar: "يبيع ساعات اليد" } },
+    { english: "one dish, many dishes", arabic: "طبق، أطباق كثيرة", transliteration: "wun dish, men-ee dish-iz", exampleSentence: { en: "I wash the dishes after dinner", ar: "أغسل الأطباق بعد العشاء" } },
+    { english: "one city, two cities", arabic: "مدينة، مدينتان", transliteration: "wun sit-ee, too sit-eez", exampleSentence: { en: "Cairo and Alexandria are big cities", ar: "القاهرة والإسكندرية مدينتان كبيرتان" } },
+    { english: "one baby, two babies", arabic: "رضيع، رضيعان", transliteration: "wun bay-bee, too bay-beez", exampleSentence: { en: "My sister has two babies", ar: "لدى أختي طفلان رضيعان" } },
+    { english: "one day, five days", arabic: "يوم، خمسة أيام", transliteration: "wun day, fyv dayz", exampleSentence: { en: "I work five days a week", ar: "أعمل خمسة أيام في الأسبوع" } },
+    { english: "one man, two men", arabic: "رجل، رجلان", transliteration: "wun man, too men", exampleSentence: { en: "Two men are at the door", ar: "يوجد رجلان عند الباب" } },
+    { english: "one woman, two women", arabic: "امرأة، امرأتان", transliteration: "wun wum-an, too wi-min", exampleSentence: { en: "The women are in the meeting", ar: "النساء في الاجتماع" } },
+    { english: "one child, three children", arabic: "طفل، ثلاثة أطفال", transliteration: "wun chyld, three chil-dren", exampleSentence: { en: "They have three children", ar: "لديهم ثلاثة أطفال" } },
+    { english: "one foot, two feet", arabic: "قدم، قدمان", transliteration: "wun foot, too feet", exampleSentence: { en: "My feet are cold", ar: "قدماي باردتان" } },
+    { english: "one tooth, many teeth", arabic: "سن، أسنان كثيرة", transliteration: "wun tooth, men-ee teeth", exampleSentence: { en: "Brush your teeth every night", ar: "نظف أسنانك كل ليلة" } },
+    { english: "one mouse, two mice", arabic: "فأر، فأران", transliteration: "wun mows, too mys", exampleSentence: { en: "There are mice in the kitchen", ar: "توجد فئران في المطبخ" } },
+    { english: "one person, two people", arabic: "شخص، شخصان", transliteration: "wun pur-son, too pee-pel", exampleSentence: { en: "Ten people work in this office", ar: "يعمل عشرة أشخاص في هذا المكتب" } },
+  ],
+  quizzes: [
+    { id: "q1", questionAr: "اختر الجمع الصحيح: 'Cairo and Alexandria are big ___'", options: ["citys", "cities", "cityes", "city"], correctAnswer: "cities" },
+    { id: "q2", questionAr: "اختر الجمع الصحيح: 'They have three ___'", options: ["child", "childs", "childrens", "children"], correctAnswer: "children" },
+    { id: "q3", questionAr: "اختر الجمع الصحيح: 'Brush your ___ every night'", options: ["teeth", "tooths", "teeths", "toothes"], correctAnswer: "teeth" },
+    { id: "q4", questionAr: "ما معنى 'mice'؟", options: ["رجال", "أقدام", "فئران", "أسنان"], correctAnswer: "فئران" },
+    { id: "q5", questionAr: "كيف تقول 'نساء' بالإنجليزية؟", options: ["womans", "women", "womens", "woman"], correctAnswer: "women" },
+  ],
+};

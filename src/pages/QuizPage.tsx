@@ -1,235 +1,186 @@
-import { useState, useEffect } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useState } from "react";
+import { useParams, Link } from "react-router-dom";
+import { Check, X } from "lucide-react";
 import { allLessons } from "@/data/lessons";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
-import { ArrowRight, CheckCircle2, XCircle, Trophy } from "lucide-react";
-import { toast } from "sonner";
+import { BackLink } from "@/components/PageIntro";
+import { GradeMark } from "@/components/GradeMark";
+import NotFound from "./NotFound";
+import { percent, saveLessonScore, shuffledOptions } from "@/lib/progress";
 import { cn } from "@/lib/utils";
+import { MixedText } from "@/components/MixedText";
+
+const PASS_MARK = 70;
+
+/** Text with Latin letters reads left to right inside its own box */
+const hasLatin = (s: string) => /[A-Za-z]/.test(s);
 
 const QuizPage = () => {
   const { lessonId } = useParams();
-  const navigate = useNavigate();
-  const lesson = allLessons.find((l) => l.id === lessonId);
+  const lessonIndex = allLessons.findIndex((l) => l.id === lessonId);
+  const lesson = allLessons[lessonIndex];
 
-  const [currentQuestion, setCurrentQuestion] = useState(0);
-  const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
-  const [showResult, setShowResult] = useState(false);
-  const [score, setScore] = useState(0);
-  const [answers, setAnswers] = useState<boolean[]>([]);
+  const [current, setCurrent] = useState(0);
+  const [answers, setAnswers] = useState<string[]>([]);
+  const [finished, setFinished] = useState(false);
 
-  if (!lesson || !lesson.quizzes) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold mb-4">الاختبار غير متوفر</h2>
-          <Button onClick={() => navigate("/")}>العودة للرئيسية</Button>
-        </div>
-      </div>
-    );
+  if (!lesson || !lesson.quizzes?.length) {
+    return <NotFound title="لا يوجد اختبار لهذا الدرس" />;
   }
 
-  const quiz = lesson.quizzes[currentQuestion];
-  const totalQuestions = lesson.quizzes.length;
-  const progress = ((currentQuestion + 1) / totalQuestions) * 100;
+  const quizzes = lesson.quizzes;
+  const total = quizzes.length;
+  const quiz = quizzes[current];
+  const selected = answers[current];
+  const correctCount = answers.filter((a, i) => a === quizzes[i]?.correctAnswer).length;
+  const isLast = current === total - 1;
 
-  const handleAnswerSelect = (answer: string) => {
-    if (selectedAnswer) return; // Already answered
-    setSelectedAnswer(answer);
+  const choose = (option: string) => {
+    if (selected) return;
+    const next = [...answers];
+    next[current] = option;
+    setAnswers(next);
+  };
 
-    const isCorrect = answer === quiz.correctAnswer;
-    setAnswers([...answers, isCorrect]);
-
-    if (isCorrect) {
-      setScore(score + 1);
-      toast.success("إجابة صحيحة! 🎉");
-    } else {
-      toast.error(`إجابة خاطئة. الإجابة الصحيحة: ${quiz.correctAnswer}`);
+  const advance = () => {
+    if (!isLast) {
+      setCurrent(current + 1);
+      return;
     }
-
-    // Auto advance after 2 seconds
-    setTimeout(() => {
-      if (currentQuestion < totalQuestions - 1) {
-        setCurrentQuestion(currentQuestion + 1);
-        setSelectedAnswer(null);
-      } else {
-        setShowResult(true);
-        saveProgress();
-      }
-    }, 2000);
+    saveLessonScore(lesson.id, percent(correctCount, total));
+    setFinished(true);
   };
 
-  const saveProgress = () => {
-    const savedProgress = localStorage.getItem("lesson-progress");
-    const progress = savedProgress ? JSON.parse(savedProgress) : [];
-    
-    const finalScore = ((score + (selectedAnswer === quiz.correctAnswer ? 1 : 0)) / totalQuestions) * 100;
-    
-    const existingIndex = progress.findIndex((p: any) => p.lessonId === lessonId);
-    
-    const newProgress = {
-      lessonId,
-      completed: true,
-      quizScore: finalScore,
-      lastAccessed: new Date().toISOString(),
-    };
-
-    if (existingIndex >= 0) {
-      progress[existingIndex] = newProgress;
-    } else {
-      progress.push(newProgress);
-    }
-
-    localStorage.setItem("lesson-progress", JSON.stringify(progress));
+  const restart = () => {
+    setAnswers([]);
+    setCurrent(0);
+    setFinished(false);
   };
 
-  const getFinalScore = () => {
-    return ((score + (selectedAnswer === quiz.correctAnswer ? 1 : 0)) / totalQuestions) * 100;
-  };
-
-  if (showResult) {
-    const finalScore = getFinalScore();
-    const passed = finalScore >= 70;
+  if (finished) {
+    const score = percent(correctCount, total);
+    const passed = score >= PASS_MARK;
+    const nextLesson = allLessons[lessonIndex + 1];
 
     return (
-      <div className="min-h-screen bg-background flex items-center justify-center p-4">
-        <Card className="max-w-2xl w-full p-8 gradient-card shadow-strong border-0 text-center">
-          <div
-            className={cn(
-              "w-24 h-24 rounded-full mx-auto mb-6 flex items-center justify-center",
-              passed ? "bg-success/20" : "bg-destructive/20"
-            )}
-          >
-            {passed ? (
-              <Trophy className="w-12 h-12 text-success" />
-            ) : (
-              <XCircle className="w-12 h-12 text-destructive" />
-            )}
-          </div>
-
-          <h2 className="text-3xl font-black mb-4">
-            {passed ? "أحسنت! 🎉" : "حاول مرة أخرى"}
-          </h2>
-          
-          <div className="mb-6">
-            <div className="text-6xl font-black mb-2 gradient-primary bg-clip-text text-transparent">
-              {finalScore.toFixed(0)}%
-            </div>
-            <p className="text-muted-foreground">
-              {score + (selectedAnswer === quiz.correctAnswer ? 1 : 0)} من {totalQuestions} إجابات صحيحة
-            </p>
-          </div>
-
-          <div className="space-y-3">
-            <Button
-              size="lg"
-              className="w-full gradient-primary text-white"
-              onClick={() => navigate(`/lesson/${lessonId}`)}
-            >
-              مراجعة الدرس
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="w-full"
-              onClick={() => {
-                setCurrentQuestion(0);
-                setSelectedAnswer(null);
-                setShowResult(false);
-                setScore(0);
-                setAnswers([]);
-              }}
-            >
-              إعادة الاختبار
-            </Button>
-            <Button
-              size="lg"
-              variant="ghost"
-              className="w-full"
-              onClick={() => navigate("/")}
-            >
-              العودة للرئيسية
-            </Button>
-          </div>
-        </Card>
-      </div>
-    );
-  }
-
-  return (
-    <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="gradient-primary text-white py-6 px-4 shadow-strong">
-        <div className="container mx-auto max-w-4xl">
-          <Button
-            variant="ghost"
-            onClick={() => navigate(`/lesson/${lessonId}`)}
-            className="text-white hover:bg-white/20 mb-4"
-          >
-            <ArrowRight className="w-4 h-4 ml-2" />
-            العودة للدرس
-          </Button>
-          <h1 className="text-2xl font-black mb-4">{lesson.titleAr} - اختبار</h1>
-          <div className="space-y-2">
-            <div className="flex justify-between text-sm">
-              <span>السؤال {currentQuestion + 1} من {totalQuestions}</span>
-              <span>النتيجة: {score}</span>
-            </div>
-            <Progress value={progress} className="h-2 bg-white/20" />
-          </div>
+      <div className="container max-w-2xl">
+        <div className="pt-8 sm:pt-10">
+          <BackLink to={`/lesson/${lesson.id}`} label={lesson.titleAr} />
         </div>
-      </header>
-
-      {/* Quiz Content */}
-      <main className="container mx-auto max-w-4xl px-4 py-8">
-        <Card className="p-8 gradient-card shadow-medium border-0">
-          <h2 className="text-2xl font-bold mb-8 text-center">{quiz.questionAr}</h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {quiz.options.map((option, index) => {
-              const isSelected = selectedAnswer === option;
-              const isCorrect = option === quiz.correctAnswer;
-              const showCorrect = selectedAnswer && isCorrect;
-              const showWrong = isSelected && !isCorrect;
-
-              return (
-                <button
-                  key={index}
-                  onClick={() => handleAnswerSelect(option)}
-                  disabled={!!selectedAnswer}
-                  className={cn(
-                    "p-6 rounded-xl border-2 transition-all duration-300 text-right font-bold text-lg",
-                    "hover:scale-105 hover:shadow-medium",
-                    !selectedAnswer &&
-                      "border-border bg-card hover:border-primary hover:bg-primary/5",
-                    showCorrect &&
-                      "border-success bg-success/10 text-success scale-105",
-                    showWrong && "border-destructive bg-destructive/10 text-destructive",
-                    selectedAnswer && !isSelected && !isCorrect && "opacity-50"
-                  )}
-                >
-                  <div className="flex items-center justify-between">
-                    <span>{option}</span>
-                    {showCorrect && <CheckCircle2 className="w-6 h-6" />}
-                    {showWrong && <XCircle className="w-6 h-6" />}
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-
-          {selectedAnswer && (
-            <div className="mt-8 p-4 rounded-lg bg-muted/50 text-center">
-              <p className="text-sm text-muted-foreground">
-                {currentQuestion < totalQuestions - 1
-                  ? "الانتقال للسؤال التالي..."
-                  : "عرض النتائج..."}
+        <section className="animate-enter rounded-2xl border bg-card p-6 sm:p-10">
+          <div className="flex flex-col-reverse items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-sm text-muted-foreground">نتيجة اختبار {lesson.titleAr}</p>
+              <h1 className="mt-1 text-[28px] leading-tight">{passed ? "أحسنت، أتقنت هذا الدرس" : "راجع الدرس وحاول مرة أخرى"}</h1>
+              <p className="mt-3 text-ink-secondary">
+                الإجابات الصحيحة: <span className="tabular">{correctCount}</span> من <span className="tabular">{total}</span>،
+                أي <bdi dir="ltr" className="tabular">{score}%</bdi>. النجاح من <bdi dir="ltr" className="tabular">{PASS_MARK}%</bdi>.
               </p>
             </div>
+            <GradeMark correct={correctCount} total={total} />
+          </div>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            {passed && nextLesson ? (
+              <>
+                <Button asChild size="lg" className="h-12 px-6 text-base">
+                  <Link to={`/lesson/${nextLesson.id}`}>الدرس التالي: {nextLesson.titleAr}</Link>
+                </Button>
+                <Button size="lg" variant="outline" className="h-12 px-6 text-base" onClick={restart}>
+                  أعد الاختبار
+                </Button>
+              </>
+            ) : (
+              <>
+                <Button size="lg" className="h-12 px-6 text-base" onClick={restart}>
+                  أعد الاختبار
+                </Button>
+                <Button asChild size="lg" variant="outline" className="h-12 px-6 text-base">
+                  <Link to={`/lesson/${lesson.id}`}>راجع الدرس</Link>
+                </Button>
+              </>
+            )}
+          </div>
+          <Link to="/lessons" className="mt-6 inline-block text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+            كل الدروس
+          </Link>
+        </section>
+      </div>
+    );
+  }
+
+  const progressPct = ((current + (selected ? 1 : 0)) / total) * 100;
+
+  return (
+    <div className="container max-w-2xl">
+      <div className="pt-8 sm:pt-10">
+        <BackLink to={`/lesson/${lesson.id}`} label="العودة إلى الدرس" />
+        <div className="flex items-baseline justify-between gap-4">
+          <p className="text-sm text-muted-foreground">اختبار {lesson.titleAr}</p>
+          <p className="text-sm text-muted-foreground">
+            السؤال <span className="tabular">{current + 1}</span> من <span className="tabular">{total}</span>
+          </p>
+        </div>
+        <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-secondary" aria-hidden>
+          <div className="h-full rounded-full bg-primary" style={{ width: `${progressPct}%` }} />
+        </div>
+      </div>
+
+      <section className="mt-8 rounded-2xl border bg-card p-6 sm:p-8" aria-live="polite">
+        <h1 className="text-[22px] leading-snug sm:text-2xl">
+          <MixedText text={quiz.questionAr} />
+        </h1>
+
+        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {shuffledOptions(`${lessonId}-${quiz.id}`, quiz.options).map((option) => {
+            const isSelected = selected === option;
+            const isCorrect = option === quiz.correctAnswer;
+            const showCorrect = Boolean(selected) && isCorrect;
+            const showWrong = isSelected && !isCorrect;
+
+            return (
+              <button
+                key={option}
+                type="button"
+                onClick={() => choose(option)}
+                disabled={Boolean(selected)}
+                aria-pressed={isSelected}
+                className={cn(
+                  "flex min-h-14 items-center justify-between gap-3 rounded-xl border bg-background px-4 py-3 text-start text-[17px]",
+                  "transition-colors duration-150 ease-out-soft",
+                  !selected && "hover:border-primary/50 hover:bg-primary/[0.04] active:scale-[0.99]",
+                  showCorrect && "border-success/50 bg-success/[0.06]",
+                  showWrong && "border-pen/50 bg-pen/[0.06]",
+                  selected && !isSelected && !isCorrect && "text-muted-foreground",
+                )}
+              >
+                <span dir={hasLatin(option) ? "ltr" : "rtl"} lang={hasLatin(option) ? "en" : "ar"} className="min-w-0">
+                  {option}
+                </span>
+                {showCorrect && <Check className="h-[18px] w-[18px] shrink-0 text-success" strokeWidth={1.5} />}
+                {showWrong && <X className="h-[18px] w-[18px] shrink-0 text-pen" strokeWidth={1.5} />}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="mt-6 flex min-h-12 flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-[15px]">
+            {!selected && <span className="text-muted-foreground">اختر إجابة واحدة</span>}
+            {selected && selected === quiz.correctAnswer && <span className="text-success">إجابة صحيحة</span>}
+            {selected && selected !== quiz.correctAnswer && (
+              <span className="text-pen">
+                الإجابة الصحيحة: <MixedText text={quiz.correctAnswer} />
+              </span>
+            )}
+          </p>
+          {selected && (
+            <Button size="lg" className="h-12 px-6 text-base" onClick={advance} autoFocus>
+              {isLast ? "عرض النتيجة" : "السؤال التالي"}
+            </Button>
           )}
-        </Card>
-      </main>
+        </div>
+      </section>
     </div>
   );
 };
