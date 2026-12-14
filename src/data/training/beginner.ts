@@ -6,9 +6,9 @@ export const beginnerParagraphs: TrainingParagraph[] = [
     titleAr: "تعريف بصديق",
     titleEn: "Introducing a Friend",
     level: 1,
-    englishText: "This is my friend. His name is Ahmed. He is from Egypt. He likes football. He is a good student. Ahmed speaks Arabic and English.",
+    englishText: "This is my friend. His name is Ahmed. He is from Egypt. He likes soccer. He is a good student. Ahmed speaks Arabic and English.",
     arabicTranslation: "هذا صديقي. اسمه أحمد. هو من مصر. يحب كرة القدم. هو طالب جيد. أحمد يتحدث العربية والإنجليزية.",
-    transliteration: "This iz may frend. Hiz naym iz Ahmed. Hee iz from Egypt. Hee layks football. Hee iz a good student. Ahmed speaks Arabic and English.",
+    transliteration: "This iz may frend. Hiz naym iz Ahmed. Hee iz from Egypt. Hee layks soccer. Hee iz a good student. Ahmed speaks Arabic and English.",
     category: 'daily',
     quizzes: [
       {
@@ -31,9 +31,9 @@ export const beginnerParagraphs: TrainingParagraph[] = [
         id: "q3",
         questionAr: "ماذا يحب أحمد؟",
         questionEn: "What does Ahmed like?",
-        options: ["Basketball", "Football", "Tennis", "Swimming"],
-        correctAnswer: "Football",
-        explanation: "النص يذكر 'He likes football' أي أنه يحب كرة القدم"
+        options: ["Basketball", "Soccer", "Tennis", "Swimming"],
+        correctAnswer: "Soccer",
+        explanation: "النص يذكر 'He likes soccer' أي أنه يحب كرة القدم"
       },
       {
         id: "q4",

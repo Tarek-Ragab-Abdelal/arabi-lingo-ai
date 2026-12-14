@@ -14,7 +14,7 @@ export const hobbiesLesson: Lesson = {
     { english: "What are your hobbies?", arabic: "ما هواياتك؟", transliteration: "wut ar yor hob-eez" },
     { english: "I like reading", arabic: "أحب القراءة", transliteration: "ay lyk ree-ding", exampleSentence: { en: "I like reading novels before I sleep.", ar: "أحب قراءة الروايات قبل أن أنام." } },
     { english: "I enjoy cooking", arabic: "أستمتع بالطبخ", transliteration: "ay en-joy kook-ing" },
-    { english: "I play football", arabic: "ألعب كرة القدم", transliteration: "ay play foot-bol", exampleSentence: { en: "I play football with my friends every Friday.", ar: "ألعب كرة القدم مع أصدقائي كل يوم جمعة." } },
+    { english: "I play soccer", arabic: "ألعب كرة القدم", transliteration: "ay play sok-er", exampleSentence: { en: "I play soccer with my friends every Friday.", ar: "ألعب كرة القدم مع أصدقائي كل يوم جمعة." } },
     { english: "I go swimming", arabic: "أمارس السباحة", transliteration: "ay goh swim-ing", exampleSentence: { en: "I go swimming twice a week.", ar: "أمارس السباحة مرتين في الأسبوع." } },
     { english: "I go to the gym", arabic: "أذهب إلى النادي الرياضي", transliteration: "ay goh too thee jim", exampleSentence: { en: "I go to the gym after work.", ar: "أذهب إلى النادي الرياضي بعد العمل." } },
     { english: "I do yoga", arabic: "أمارس اليوغا", transliteration: "ay doo yoh-ga" },
@@ -33,6 +33,6 @@ export const hobbiesLesson: Lesson = {
     { id: "q2", questionAr: "كيف تقول 'أي فريق تشجع؟' بالإنجليزية؟", options: ["Which team do you support?", "Which team won?", "Where is your team?", "Do you play for a team?"], correctAnswer: "Which team do you support?" },
     { id: "q3", questionAr: "ما معنى 'It was a draw'؟", options: ["انتهت بالتعادل", "فزنا", "خسرنا", "ألغيت المباراة"], correctAnswer: "انتهت بالتعادل" },
     { id: "q4", questionAr: "أكمل الجملة: I ___ swimming twice a week.", options: ["go", "play", "have", "make"], correctAnswer: "go" },
-    { id: "q5", questionAr: "أكمل الجملة: I ___ football with my friends.", options: ["play", "go", "do", "make"], correctAnswer: "play" },
+    { id: "q5", questionAr: "أكمل الجملة: I ___ soccer with my friends.", options: ["play", "go", "do", "make"], correctAnswer: "play" },
   ],
 };

@@ -11,7 +11,7 @@ export const thereIsThereAreLesson: Lesson = {
   level: 2,
   items: [
     { english: "There is", arabic: "يوجد (للمفرد)", transliteration: "ther iz", exampleSentence: { en: "There is a bank near my house", ar: "يوجد بنك قرب بيتي" } },
-    { english: "There are", arabic: "يوجد (للجمع)", transliteration: "ther ar", exampleSentence: { en: "There are two bedrooms in the flat", ar: "توجد غرفتا نوم في الشقة" } },
+    { english: "There are", arabic: "يوجد (للجمع)", transliteration: "ther ar", exampleSentence: { en: "There are two bedrooms in the apartment", ar: "توجد غرفتا نوم في الشقة" } },
     { english: "There's", arabic: "يوجد (صيغة مختصرة)", transliteration: "therz", exampleSentence: { en: "There's a café on the corner", ar: "يوجد مقهى عند الزاوية" } },
     { english: "There is a book", arabic: "يوجد كتاب", transliteration: "ther iz a book", exampleSentence: { en: "There is a book on the desk", ar: "يوجد كتاب على المكتب" } },
     { english: "There are some apples", arabic: "يوجد بعض التفاح", transliteration: "ther ar sum ap-elz", exampleSentence: { en: "There are some apples in the fridge", ar: "يوجد بعض التفاح في الثلاجة" } },
@@ -28,7 +28,7 @@ export const thereIsThereAreLesson: Lesson = {
   ],
   quizzes: [
     { id: "q1", questionAr: "أكمل الجملة: '___ a hospital near my house'", options: ["There are", "There is", "There have", "It have"], correctAnswer: "There is" },
-    { id: "q2", questionAr: "أكمل الجملة: 'There ___ three bedrooms in our flat'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
+    { id: "q2", questionAr: "أكمل الجملة: 'There ___ three bedrooms in our apartment'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
     { id: "q3", questionAr: "أكمل السؤال: '___ there any shops in this street?'", options: ["Is", "Do", "Have", "Are"], correctAnswer: "Are" },
     { id: "q4", questionAr: "ما معنى 'There isn't any milk'؟", options: ["لا يوجد حليب", "يوجد حليب", "هل يوجد حليب؟", "يوجد الكثير من الحليب"], correctAnswer: "لا يوجد حليب" },
     { id: "q5", questionAr: "كيف تقول 'هل يوجد بنك قريب من هنا؟' بالإنجليزية؟", options: ["Are there a bank near here?", "Is it a bank near here?", "Is there a bank near here?", "Does there a bank near here?"], correctAnswer: "Is there a bank near here?" },

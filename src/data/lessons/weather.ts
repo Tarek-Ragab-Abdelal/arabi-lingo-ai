@@ -27,10 +27,10 @@ export const weatherLesson: Lesson = {
     { english: "Summer", arabic: "الصيف", transliteration: "sum-er", exampleSentence: { en: "We go to the beach in summer.", ar: "نذهب إلى الشاطئ في الصيف." } },
     { english: "Winter", arabic: "الشتاء", transliteration: "win-ter", exampleSentence: { en: "Winter in Amman is cold.", ar: "الشتاء في عمّان بارد." } },
     { english: "Spring", arabic: "الربيع", transliteration: "spring" },
-    { english: "Autumn", arabic: "الخريف", transliteration: "aw-tum" },
+    { english: "Fall", arabic: "الخريف", transliteration: "fawl", exampleSentence: { en: "The weather is nice in the fall.", ar: "الطقس جميل في الخريف." } },
   ],
   quizzes: [
-    { id: "q1", questionAr: "كيف تقول 'الصيف' بالإنجليزية؟", options: ["Summer", "Winter", "Spring", "Autumn"], correctAnswer: "Summer" },
+    { id: "q1", questionAr: "كيف تقول 'الصيف' بالإنجليزية؟", options: ["Summer", "Winter", "Spring", "Fall"], correctAnswer: "Summer" },
     { id: "q2", questionAr: "ما معنى 'Cloudy'؟", options: ["غائم", "مشمس", "ممطر", "كثير الرياح"], correctAnswer: "غائم" },
     { id: "q3", questionAr: "كيف تقول 'بارد' بالإنجليزية؟", options: ["Cold", "Hot", "Warm", "Sunny"], correctAnswer: "Cold" },
     { id: "q4", questionAr: "ما معنى 'Winter'؟", options: ["الشتاء", "الصيف", "الربيع", "الخريف"], correctAnswer: "الشتاء" },

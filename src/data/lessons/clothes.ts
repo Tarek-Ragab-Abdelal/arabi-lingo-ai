@@ -13,7 +13,7 @@ export const clothesLesson: Lesson = {
     { english: "Clothes", arabic: "الملابس", transliteration: "klohz", exampleSentence: { en: "I buy new clothes for Eid.", ar: "أشتري ملابس جديدة للعيد." } },
     { english: "Shirt", arabic: "القميص", transliteration: "shurt", exampleSentence: { en: "He is wearing a white shirt.", ar: "يرتدي قميصا أبيض." } },
     { english: "T-shirt", arabic: "التيشيرت", transliteration: "tee-shurt" },
-    { english: "Trousers", arabic: "البنطلون", transliteration: "trow-zerz", exampleSentence: { en: "These trousers are too long.", ar: "هذا البنطلون أطول من اللازم." } },
+    { english: "Pants", arabic: "البنطلون", transliteration: "pants", exampleSentence: { en: "These pants are too long.", ar: "هذا البنطلون أطول من اللازم." } },
     { english: "Jeans", arabic: "الجينز", transliteration: "jeenz" },
     { english: "Dress", arabic: "الفستان", transliteration: "dres", exampleSentence: { en: "She has a blue dress.", ar: "لديها فستان أزرق." } },
     { english: "Skirt", arabic: "التنورة", transliteration: "skurt" },
@@ -26,7 +26,7 @@ export const clothesLesson: Lesson = {
     { english: "Scarf", arabic: "الوشاح", transliteration: "skarf" },
     { english: "Belt", arabic: "الحزام", transliteration: "belt" },
     { english: "Bag", arabic: "الحقيبة", transliteration: "bag" },
-    { english: "Pyjamas", arabic: "ملابس النوم", transliteration: "pa-jaa-maz" },
+    { english: "Pajamas", arabic: "ملابس النوم", transliteration: "pa-jaa-maz" },
     { english: "Wear", arabic: "يرتدي / يلبس", transliteration: "wair", exampleSentence: { en: "I wear a uniform at work.", ar: "أرتدي زيا موحدا في العمل." } },
   ],
   quizzes: [

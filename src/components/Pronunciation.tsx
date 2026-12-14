@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { bestResult, PronunciationResult } from "@/lib/pronunciation";
 import { recognitionErrorText, RecognitionError, useSpeechRecognition } from "@/hooks/useSpeechRecognition";
 
-/** One phrase to practise: listen to the learner, then score each word */
+/** One phrase to practice: listen to the learner, then score each word */
 export function usePronunciation(target: string) {
   const { listen, stop, status, error, supported } = useSpeechRecognition();
   const [result, setResult] = useState<PronunciationResult | null>(null);

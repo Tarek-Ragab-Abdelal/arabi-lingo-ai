@@ -24,7 +24,7 @@ export const phrasalVerbsLesson: Lesson = {
     { english: "Pick up", arabic: "يقل شخصا بالسيارة، أو يلتقط شيئا", transliteration: "pik up", exampleSentence: { en: "I'll pick you up from the airport at nine.", ar: "سأقلك من المطار في الساعة التاسعة." } },
     { english: "Call back", arabic: "يعاود الاتصال", transliteration: "kol bak", exampleSentence: { en: "He's in a meeting. Can you call back later?", ar: "إنه في اجتماع. هل يمكنك معاودة الاتصال لاحقا؟" } },
     { english: "Get along with", arabic: "يتفاهم مع شخص، علاقته جيدة به", transliteration: "get a-long with", exampleSentence: { en: "I get along well with my colleagues.", ar: "علاقتي جيدة بزملائي في العمل." } },
-    { english: "Fill in", arabic: "يملأ استمارة", transliteration: "fil in", exampleSentence: { en: "Please fill in this form and sign it.", ar: "من فضلك املأ هذه الاستمارة ووقعها." } },
+    { english: "Fill out", arabic: "يملأ استمارة", transliteration: "fil owt", exampleSentence: { en: "Please fill out this form and sign it.", ar: "من فضلك املأ هذه الاستمارة ووقعها." } },
     { english: "Carry on", arabic: "يواصل، يستمر", transliteration: "kar-ee on", exampleSentence: { en: "Sorry for interrupting. Please carry on.", ar: "آسف على المقاطعة. تفضل أكمل." } },
     { english: "Break down", arabic: "يتعطل", transliteration: "brayk down", exampleSentence: { en: "Our car broke down on the way to Alexandria.", ar: "تعطلت سيارتنا في الطريق إلى الإسكندرية." } },
   ],

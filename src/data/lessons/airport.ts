@@ -22,7 +22,7 @@ export const airportLesson: Lesson = {
     { english: "Which gate does my flight leave from?", arabic: "من أي بوابة تقلع رحلتي؟", transliteration: "wich gayt duz my flyt leev from", exampleSentence: { en: "Which gate does flight MS 985 leave from? Gate 12.", ar: "من أي بوابة تقلع الرحلة MS 985؟ البوابة 12." } },
     { english: "Boarding will begin in twenty minutes", arabic: "سيبدأ الصعود إلى الطائرة بعد عشرين دقيقة", transliteration: "bor-ding wil bee-gin in twen-tee min-its", exampleSentence: { en: "Boarding will begin in twenty minutes at gate 7.", ar: "سيبدأ الصعود إلى الطائرة بعد عشرين دقيقة من البوابة 7." } },
     { english: "This is the final call for flight 342", arabic: "هذا هو النداء الأخير للرحلة 342", transliteration: "this iz thee fy-nal kol for flyt three for too" },
-    { english: "My flight has been cancelled", arabic: "لقد ألغيت رحلتي", transliteration: "my flyt haz been kan-seld", exampleSentence: { en: "My flight has been cancelled. Can you put me on the next one?", ar: "لقد ألغيت رحلتي. هل يمكنكم وضعي على الرحلة التالية؟" } },
+    { english: "My flight has been canceled", arabic: "لقد ألغيت رحلتي", transliteration: "my flyt haz been kan-suld", exampleSentence: { en: "My flight has been canceled. Can you put me on the next one?", ar: "لقد ألغيت رحلتي. هل يمكنكم وضعي على الرحلة التالية؟" } },
     { english: "I missed my connecting flight", arabic: "فاتتني رحلة الربط", transliteration: "ay mist my ko-nek-ting flyt" },
     { english: "What is the purpose of your visit?", arabic: "ما الغرض من زيارتك؟", transliteration: "wut iz thee pur-pus ov yor viz-it", exampleSentence: { en: "What is the purpose of your visit? I'm here on business.", ar: "ما الغرض من زيارتك؟ أنا هنا في رحلة عمل." } },
     { english: "How long are you staying?", arabic: "كم ستبقى من الوقت؟", transliteration: "how long ar yoo stay-ing" },
@@ -34,7 +34,7 @@ export const airportLesson: Lesson = {
     { id: "q1", questionAr: "ما معنى 'boarding pass'؟", options: ["بطاقة صعود الطائرة", "جواز السفر", "تذكرة القطار", "حقيبة اليد"], correctAnswer: "بطاقة صعود الطائرة" },
     { id: "q2", questionAr: "كيف تطلب مقعدا بجوار النافذة بالإنجليزية؟", options: ["Could I have a window seat?", "Could I have an aisle seat?", "Could I open the window?", "Could I change my flight?"], correctAnswer: "Could I have a window seat?" },
     { id: "q3", questionAr: "ما معنى 'Your bag is overweight'؟", options: ["حقيبتك تتجاوز الوزن المسموح", "حقيبتك متضررة", "حقيبتك لم تصل", "حقيبتك صغيرة جدا"], correctAnswer: "حقيبتك تتجاوز الوزن المسموح" },
-    { id: "q4", questionAr: "سألك موظف الجوازات 'What is the purpose of your visit?'. ما الإجابة المناسبة؟", options: ["I'm here on holiday", "Gate 12", "Two bags", "A window seat"], correctAnswer: "I'm here on holiday" },
-    { id: "q5", questionAr: "كيف تقول 'فاتتني رحلة الربط' بالإنجليزية؟", options: ["I missed my connecting flight", "My flight has been cancelled", "My flight is delayed", "I lost my boarding pass"], correctAnswer: "I missed my connecting flight" },
+    { id: "q4", questionAr: "سألك موظف الجوازات 'What is the purpose of your visit?'. ما الإجابة المناسبة؟", options: ["I'm here on vacation", "Gate 12", "Two bags", "A window seat"], correctAnswer: "I'm here on vacation" },
+    { id: "q5", questionAr: "كيف تقول 'فاتتني رحلة الربط' بالإنجليزية؟", options: ["I missed my connecting flight", "My flight has been canceled", "My flight is delayed", "I lost my boarding pass"], correctAnswer: "I missed my connecting flight" },
   ],
 };

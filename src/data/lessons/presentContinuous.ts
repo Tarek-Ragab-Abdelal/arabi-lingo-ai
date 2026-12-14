@@ -29,7 +29,7 @@ export const presentContinuousLesson: Lesson = {
   ],
   quizzes: [
     { id: "q1", questionAr: "اختر الفعل الصحيح: 'Look, it ___ raining now'", options: ["is", "are", "am", "be"], correctAnswer: "is" },
-    { id: "q2", questionAr: "اختر الفعل الصحيح: 'They ___ playing football now'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
+    { id: "q2", questionAr: "اختر الفعل الصحيح: 'They ___ playing soccer now'", options: ["is", "am", "are", "be"], correctAnswer: "are" },
     { id: "q3", questionAr: "اختر الصيغة الصحيحة: 'She is ___ dinner now'", options: ["cook", "cooks", "cooked", "cooking"], correctAnswer: "cooking" },
     { id: "q4", questionAr: "ما معنى 'What are you doing?'؟", options: ["ماذا فعلت؟", "ماذا تفعل؟", "أين تعمل؟", "ماذا تريد؟"], correctAnswer: "ماذا تفعل؟" },
     { id: "q5", questionAr: "كيف تقول 'أنا لا أعمل الآن' بالإنجليزية؟", options: ["I'm not working now", "I don't working now", "I not working now", "I'm not work now"], correctAnswer: "I'm not working now" },

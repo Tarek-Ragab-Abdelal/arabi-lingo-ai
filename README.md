@@ -10,6 +10,8 @@ Live: https://tarek-ragab-abdelal.github.io/arabi-lingo-ai/
 - **Pronunciation practice with correction.** Say a word or phrase and the app marks each word you got right and underlines the ones to repeat. It uses the browser's own speech recognition (Web Speech API), free and with no key. Chrome, Edge and Safari support it; Firefox does not, and in Chrome the audio goes to the browser maker's speech service.
 - **Progress stays on the device** in `localStorage`. No account, no backend.
 
+All English in the course is American English, in spelling and in word choice (apartment, vacation, pants, check, fall). The pronunciation hints and the read-aloud voice are American too.
+
 The interface is right to left Arabic. English text is isolated in its own left to right boxes so punctuation stays where it belongs.
 
 ## Stack

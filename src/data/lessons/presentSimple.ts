@@ -19,7 +19,7 @@ export const presentSimpleLesson: Lesson = {
     { english: "He studies", arabic: "هو يدرس", transliteration: "hee stud-eez", exampleSentence: { en: "He studies English at university", ar: "يدرس اللغة الإنجليزية في الجامعة" } },
     { english: "She has", arabic: "هي لديها", transliteration: "shee haz", exampleSentence: { en: "She has two brothers", ar: "لديها أخوان" } },
     { english: "We eat", arabic: "نحن نأكل", transliteration: "wee eet", exampleSentence: { en: "We eat dinner at eight", ar: "نتناول العشاء في الساعة الثامنة" } },
-    { english: "They play", arabic: "هم يلعبون", transliteration: "thay play", exampleSentence: { en: "They play football on Fridays", ar: "يلعبون كرة القدم أيام الجمعة" } },
+    { english: "They play", arabic: "هم يلعبون", transliteration: "thay play", exampleSentence: { en: "They play soccer on Fridays", ar: "يلعبون كرة القدم أيام الجمعة" } },
     { english: "I don't like", arabic: "أنا لا أحب", transliteration: "ay dohnt lyk", exampleSentence: { en: "I don't like coffee", ar: "لا أحب القهوة" } },
     { english: "He doesn't work", arabic: "هو لا يعمل", transliteration: "hee duz-ent wurk", exampleSentence: { en: "He doesn't work on Friday", ar: "لا يعمل يوم الجمعة" } },
     { english: "They don't speak", arabic: "هم لا يتحدثون", transliteration: "thay dohnt speek", exampleSentence: { en: "They don't speak French", ar: "لا يتحدثون الفرنسية" } },

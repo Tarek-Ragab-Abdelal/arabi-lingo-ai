@@ -23,7 +23,7 @@ export const houseRoomsLesson: Lesson = {
     { english: "Table", arabic: "الطاولة", transliteration: "tay-bel", exampleSentence: { en: "The keys are on the table.", ar: "المفاتيح على الطاولة." } },
     { english: "Chair", arabic: "الكرسي", transliteration: "chair" },
     { english: "Sofa", arabic: "الأريكة", transliteration: "soh-fa" },
-    { english: "Wardrobe", arabic: "خزانة الملابس", transliteration: "war-drohb" },
+    { english: "Closet", arabic: "خزانة الملابس", transliteration: "kloz-et" },
     { english: "Fridge", arabic: "الثلاجة", transliteration: "frij", exampleSentence: { en: "The milk is in the fridge.", ar: "الحليب في الثلاجة." } },
     { english: "Stairs", arabic: "الدرج", transliteration: "stairz" },
     { english: "Balcony", arabic: "الشرفة", transliteration: "bal-ko-nee" },

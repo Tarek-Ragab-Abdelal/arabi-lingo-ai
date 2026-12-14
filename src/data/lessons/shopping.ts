@@ -14,7 +14,7 @@ export const shoppingLesson: Lesson = {
     { english: "I'm just looking, thanks", arabic: "ألقي نظرة فقط، شكرا", transliteration: "aym just look-ing, thanks" },
     { english: "Do you have a smaller size?", arabic: "هل لديك مقاس أصغر؟", transliteration: "doo yoo hav a smol-er syz", exampleSentence: { en: "These shoes are too big. Do you have a smaller size?", ar: "هذا الحذاء كبير جدا. هل لديك مقاس أصغر؟" } },
     { english: "Do you have this in another color?", arabic: "هل لديك هذا بلون آخر؟", transliteration: "doo yoo hav this in a-nuth-er kul-er", exampleSentence: { en: "I like this shirt. Do you have it in blue?", ar: "يعجبني هذا القميص. هل لديك منه باللون الأزرق؟" } },
-    { english: "Can I try it on?", arabic: "هل يمكنني تجربته؟", transliteration: "kan ay try it on", exampleSentence: { en: "Can I try on these trousers?", ar: "هل يمكنني تجربة هذا البنطال؟" } },
+    { english: "Can I try it on?", arabic: "هل يمكنني تجربته؟", transliteration: "kan ay try it on", exampleSentence: { en: "Can I try on these pants?", ar: "هل يمكنني تجربة هذا البنطال؟" } },
     { english: "Where is the fitting room?", arabic: "أين غرفة القياس؟", transliteration: "wer iz thee fit-ing room" },
     { english: "It's too expensive", arabic: "إنه غالٍ جدا", transliteration: "its too eks-pen-siv", exampleSentence: { en: "It's too expensive for me. Do you have anything cheaper?", ar: "إنه غالٍ جدا بالنسبة لي. هل لديك شيء أرخص؟" } },
     { english: "Is there a discount?", arabic: "هل يوجد خصم؟", transliteration: "iz ther a dis-kownt", exampleSentence: { en: "Is there a discount if I buy two?", ar: "هل يوجد خصم إذا اشتريت اثنين؟" } },

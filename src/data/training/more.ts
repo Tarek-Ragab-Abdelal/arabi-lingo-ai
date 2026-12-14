@@ -48,7 +48,7 @@ export const moreParagraphs: TrainingParagraph[] = [
         id: "q5",
         questionAr: "متى تكون الفاكهة رخيصة؟",
         questionEn: "When is fruit cheap?",
-        options: ["In winter", "In spring", "In summer", "In autumn"],
+        options: ["In winter", "In spring", "In summer", "In the fall"],
         correctAnswer: "In summer",
         explanation: "النص يذكر 'Fruit is cheap in summer' أي أن الفاكهة رخيصة في الصيف"
       }
@@ -206,7 +206,7 @@ export const moreParagraphs: TrainingParagraph[] = [
         id: "q5",
         questionAr: "إلى أين ذهبوا في المساء؟",
         questionEn: "Where did they go in the evening?",
-        options: ["The Citadel of Qaitbay", "The Library of Alexandria", "A shopping mall", "A football stadium"],
+        options: ["The Citadel of Qaitbay", "The Library of Alexandria", "A shopping mall", "A soccer stadium"],
         correctAnswer: "The Citadel of Qaitbay",
         explanation: "النص يذكر 'In the evening, we walked to the Citadel of Qaitbay' أي أنهم مشوا إلى قلعة قايتباي"
       }
@@ -217,16 +217,16 @@ export const moreParagraphs: TrainingParagraph[] = [
     titleAr: "خطط عطلة نهاية الأسبوع",
     titleEn: "Weekend Plans",
     level: 2,
-    englishText: "Tomorrow is Friday, and I have a lot of plans. In the morning, I am going to clean my room. Then I am going to visit my grandmother in Giza. She always cooks molokhia for me. In the afternoon, I am going to play football with my friends at the club. My sister Nour is going to study for her exams. In the evening, we are going to watch a film at home. On Saturday, I am going to rest and read a book.",
+    englishText: "Tomorrow is Friday, and I have a lot of plans. In the morning, I am going to clean my room. Then I am going to visit my grandmother in Giza. She always cooks molokhia for me. In the afternoon, I am going to play soccer with my friends at the club. My sister Nour is going to study for her exams. In the evening, we are going to watch a film at home. On Saturday, I am going to rest and read a book.",
     arabicTranslation: "غداً يوم الجمعة، ولدي خطط كثيرة. في الصباح، سأنظف غرفتي. ثم سأزور جدتي في الجيزة. هي تطبخ لي الملوخية دائماً. بعد الظهر، سألعب كرة القدم مع أصدقائي في النادي. ستدرس أختي نور استعداداً لامتحاناتها. في المساء، سنشاهد فيلماً في البيت. يوم السبت، سأرتاح وأقرأ كتاباً.",
-    transliteration: "Tomoro iz Fryday, and ay hayv a lot of planz. In thee morning, ay am going to kleen may room. Then ay am going to vizit may grandmothr in Giza. Shee olwayz kooks molokhia for mee. In thee afternoon, ay am going to play football with may frendz at thee klab. May sistr Nour iz going to stady for her egzamz. In thee eevning, wee ar going to woch a film at hom. On Saturday, ay am going to rest and reed a book.",
+    transliteration: "Tomoro iz Fryday, and ay hayv a lot of planz. In thee morning, ay am going to kleen may room. Then ay am going to vizit may grandmothr in Giza. Shee olwayz kooks molokhia for mee. In thee afternoon, ay am going to play soccer with may frendz at thee klab. May sistr Nour iz going to stady for her egzamz. In thee eevning, wee ar going to woch a film at hom. On Saturday, ay am going to rest and reed a book.",
     category: 'daily',
     quizzes: [
       {
         id: "q1",
         questionAr: "ماذا سيفعل الكاتب في الصباح؟",
         questionEn: "What is the writer going to do in the morning?",
-        options: ["Play football", "Clean his room", "Go shopping", "Read a book"],
+        options: ["Play soccer", "Clean his room", "Go shopping", "Read a book"],
         correctAnswer: "Clean his room",
         explanation: "النص يذكر 'In the morning, I am going to clean my room' أي أنه سينظف غرفته"
       },
@@ -250,7 +250,7 @@ export const moreParagraphs: TrainingParagraph[] = [
         id: "q4",
         questionAr: "ماذا ستفعل نور؟",
         questionEn: "What is Nour going to do?",
-        options: ["Play football", "Cook dinner", "Study for her exams", "Clean her room"],
+        options: ["Play soccer", "Cook dinner", "Study for her exams", "Clean her room"],
         correctAnswer: "Study for her exams",
         explanation: "النص يقول 'My sister Nour is going to study for her exams' أي أنها ستدرس لامتحاناتها"
       },
