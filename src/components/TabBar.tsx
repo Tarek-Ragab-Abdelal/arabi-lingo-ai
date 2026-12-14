@@ -1,61 +1,65 @@
-import { NavLink } from "react-router-dom";
-import { BookOpen, FileText, Home, Mic } from "lucide-react";
+import { NavLink, useLocation } from "react-router-dom";
+import { AudioLines, BookOpen, FileText, Home } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const tabs = [
-  { to: "/", label: "الرئيسية", icon: Home, end: true },
-  { to: "/lessons", label: "الدروس", icon: BookOpen, end: false },
-  { to: "/training", label: "التدريب", icon: FileText, end: false },
+  { to: "/", label: "الرئيسية", icon: Home, match: (p: string) => p === "/" },
+  { to: "/lessons", label: "الدروس", icon: BookOpen, match: (p: string) => /^\/(lessons|lesson|quiz)(\/|$)/.test(p) },
+  { to: "/training", label: "التدريب", icon: FileText, match: (p: string) => /^\/training(\/|$)/.test(p) },
+  { to: "/pronunciation", label: "النطق", icon: AudioLines, match: (p: string) => p.startsWith("/pronunciation") },
 ];
 
 /**
- * Floating bar for phones and tablets: a frosted paper pill with the three
- * sections, and a round button for pronunciation practice beside it.
+ * Floating bar for phones and tablets: a frosted paper pill with the four
+ * sections. The highlight slides to the tab you open, so moving between
+ * pages reads as one motion.
  */
-const TabBar = () => (
-  <nav
-    aria-label="التنقل"
-    className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(12px,env(safe-area-inset-bottom))] lg:hidden"
-  >
-    <div className="pointer-events-auto mx-auto flex max-w-md items-center gap-3">
-      <div className="flex h-[68px] flex-1 items-center rounded-full border border-foreground/10 bg-card/80 p-1.5 shadow-[0_8px_24px_rgba(31,27,22,0.12)] backdrop-blur-xl backdrop-saturate-150">
-        {tabs.map(({ to, label, icon: Icon, end }) => (
-          <NavLink
-            key={to}
-            to={to}
-            end={end}
-            className={({ isActive }) =>
-              cn(
-                "flex h-full flex-1 flex-col items-center justify-center gap-0.5 rounded-full text-[12px] leading-4 transition-colors duration-150 ease-out-soft",
-                isActive ? "bg-foreground/[0.06] text-foreground" : "text-muted-foreground hover:text-foreground",
-              )
-            }
-          >
-            {({ isActive }) => (
-              <>
-                <Icon className="h-[22px] w-[22px]" strokeWidth={isActive ? 1.75 : 1.5} />
-                <span className={isActive ? "font-medium" : undefined}>{label}</span>
-              </>
-            )}
-          </NavLink>
-        ))}
-      </div>
+const TabBar = () => {
+  const { pathname } = useLocation();
+  const active = tabs.findIndex((t) => t.match(pathname));
 
-      <NavLink
-        to="/pronunciation"
-        aria-label="تمرين النطق"
-        className={({ isActive }) =>
-          cn(
-            "flex h-[68px] w-[68px] shrink-0 items-center justify-center rounded-full border border-foreground/10 bg-card/80 text-pen shadow-[0_8px_24px_rgba(31,27,22,0.12)] backdrop-blur-xl backdrop-saturate-150",
-            "transition-colors duration-150 ease-out-soft active:scale-[0.97]",
-            isActive && "border-pen/30 bg-pen/[0.08]",
-          )
-        }
-      >
-        <Mic className="h-7 w-7" strokeWidth={1.75} />
-      </NavLink>
-    </div>
-  </nav>
-);
+  return (
+    <nav
+      aria-label="التنقل"
+      className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(12px,env(safe-area-inset-bottom))] lg:hidden"
+    >
+      <div className="pointer-events-auto relative mx-auto grid h-[68px] max-w-md grid-cols-4 rounded-full border border-foreground/10 bg-card/75 p-1.5 shadow-[0_10px_30px_rgba(31,27,22,0.14)] backdrop-blur-xl backdrop-saturate-150">
+        {/* sliding highlight: one quarter wide, moved by whole steps */}
+        <span
+          aria-hidden
+          className={cn(
+            "absolute inset-y-1.5 start-1.5 w-[calc((100%-12px)/4)] rounded-full bg-primary/[0.09] ring-1 ring-inset ring-primary/10",
+            "transition-[transform,opacity] ease-out-soft motion-reduce:transition-none",
+            active < 0 && "opacity-0",
+          )}
+          style={{ transform: `translateX(${Math.max(active, 0) * -100}%)`, transitionDuration: "420ms" }}
+        />
+        {tabs.map(({ to, label, icon: Icon }, i) => {
+          const isActive = i === active;
+          return (
+            <NavLink
+              key={to}
+              to={to}
+              aria-current={isActive ? "page" : undefined}
+              className={cn(
+                "relative z-10 flex flex-col items-center justify-center gap-0.5 rounded-full text-[12px] leading-4 transition-colors duration-200 ease-out-soft active:scale-[0.97]",
+                isActive ? "text-primary" : "text-muted-foreground hover:text-foreground",
+              )}
+            >
+              <Icon
+                className={cn(
+                  "h-[22px] w-[22px] transition-transform duration-300 ease-out-soft",
+                  isActive && "-translate-y-px scale-110",
+                )}
+                strokeWidth={isActive ? 1.75 : 1.5}
+              />
+              <span className={isActive ? "font-medium" : undefined}>{label}</span>
+            </NavLink>
+          );
+        })}
+      </div>
+    </nav>
+  );
+};
 
 export default TabBar;

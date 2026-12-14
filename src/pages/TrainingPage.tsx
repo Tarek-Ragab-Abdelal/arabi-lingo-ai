@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Check } from "lucide-react";
 import { allTrainingParagraphs, trainingByLevel } from "@/data/training";
-import { trainingCategories, trainingLevels } from "@/data/levels";
+import { levelTone, trainingCategories, trainingLevels } from "@/data/levels";
+import { cn } from "@/lib/utils";
 import { ProgressTracker } from "@/components/ProgressTracker";
 import { PageIntro } from "@/components/PageIntro";
 import { TrainingProgress } from "@/types/lesson";
@@ -35,13 +36,16 @@ const TrainingPage = () => {
         return (
           <section key={level} className="mt-12 sm:mt-14" aria-labelledby={`t-level-${level}`}>
             <div className="mb-5 flex items-end justify-between gap-4 border-b pb-3">
-              <div>
-                <p className="text-[13px] text-muted-foreground">
-                  المستوى <span className="tabular">{level}</span>
-                </p>
-                <h2 id={`t-level-${level}`} className="text-xl">
-                  {trainingLevels[Number(level)]}
-                </h2>
+              <div className="flex items-stretch gap-3">
+                <span aria-hidden className={cn("w-1 shrink-0 rounded-full", levelTone[Number(level)]?.bar)} />
+                <div>
+                  <p className={cn("text-[13px]", levelTone[Number(level)]?.text)}>
+                    المستوى <span className="tabular">{level}</span>
+                  </p>
+                  <h2 id={`t-level-${level}`} className="text-xl">
+                    {trainingLevels[Number(level)]}
+                  </h2>
+                </div>
               </div>
               <p className="shrink-0 text-sm text-muted-foreground">
                 <span className="tabular">{levelDone}</span> من <span className="tabular">{paragraphs.length}</span>
@@ -55,8 +59,9 @@ const TrainingPage = () => {
                   <Link
                     key={paragraph.id}
                     to={`/training/${paragraph.id}`}
-                    className="flex h-full flex-col rounded-xl border bg-card p-5 transition-colors duration-150 ease-out-soft hover:border-foreground/20"
+                    className="relative flex h-full flex-col rounded-xl border bg-card p-5 transition-colors duration-150 ease-out-soft hover:border-foreground/20"
                   >
+                    <span aria-hidden className={cn("absolute -top-px start-5 h-1 w-10 rounded-b-full", levelTone[Number(level)]?.bar)} />
                     <div className="flex items-center justify-between gap-4 text-[13px] text-muted-foreground">
                       <span>{trainingCategories[paragraph.category]}</span>
                       {p ? (

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { allLessons } from "@/data/lessons";
-import { lessonLevels } from "@/data/levels";
+import { lessonLevels, levelTone } from "@/data/levels";
+import { cn } from "@/lib/utils";
 import { LessonCard } from "@/components/LessonCard";
 import { ProgressTracker } from "@/components/ProgressTracker";
 import { PageIntro } from "@/components/PageIntro";
@@ -37,14 +38,17 @@ const LessonsPage = () => {
         return (
           <section key={level} className="mt-12 sm:mt-14" aria-labelledby={`level-${level}`}>
             <div className="mb-5 flex items-end justify-between gap-4 border-b pb-3">
-              <div>
-                <p className="text-[13px] text-muted-foreground">
+              <div className="flex items-stretch gap-3">
+                <span aria-hidden className={cn("w-1 shrink-0 rounded-full", levelTone[level]?.bar)} />
+                <div>
+                <p className={cn("text-[13px]", levelTone[level]?.text)}>
                   المستوى <span className="tabular">{level}</span>
                 </p>
                 <h2 id={`level-${level}`} className="text-xl">
                   {cfg?.title}
                 </h2>
                 {cfg?.desc && <p className="mt-1 text-sm text-ink-secondary">{cfg.desc}</p>}
+                </div>
               </div>
               <p className="shrink-0 text-sm text-muted-foreground">
                 <span className="tabular">{levelDone}</span> من <span className="tabular">{lessons.length}</span>
@@ -64,6 +68,7 @@ const LessonsPage = () => {
                     category={lesson.category}
                     descriptionAr={lesson.descriptionAr}
                     items={lesson.items}
+                    level={lesson.level}
                     completed={Boolean(p)}
                     score={p?.quizScore}
                   />

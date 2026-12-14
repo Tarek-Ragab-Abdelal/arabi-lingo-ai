@@ -3,6 +3,7 @@ import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { MixedText } from "@/components/MixedText";
 import { itemsLabel } from "@/lib/arabic";
+import { levelTone } from "@/data/levels";
 
 interface LessonCardProps {
   id: string;
@@ -12,6 +13,7 @@ interface LessonCardProps {
   category: string;
   descriptionAr: string;
   items: { english: string }[];
+  level: number;
   completed?: boolean;
   score?: number;
 }
@@ -25,15 +27,18 @@ export const LessonCard = ({
   category,
   descriptionAr,
   items,
+  level,
   completed = false,
   score,
 }: LessonCardProps) => (
   <Link
     to={`/lesson/${id}`}
     className={cn(
-      "group flex h-full flex-col rounded-xl border bg-card p-5 transition-colors duration-150 ease-out-soft hover:border-foreground/20",
+      "group relative flex h-full flex-col rounded-xl border bg-card p-5 transition-colors duration-150 ease-out-soft hover:border-foreground/20",
     )}
   >
+    {/* the level's divider tab */}
+    <span aria-hidden className={cn("absolute -top-px start-5 h-1 w-10 rounded-b-full", levelTone[level]?.bar)} />
     <div className="flex items-center justify-between gap-4 text-[13px] text-muted-foreground">
       <span>
         <span className="tabular">{String(index).padStart(2, "0")}</span>

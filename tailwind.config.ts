@@ -49,6 +49,15 @@ export default {
         },
         success: "hsl(var(--success))",
         pen: "hsl(var(--pen))",
+        marker: "hsl(var(--marker))",
+        note: "hsl(var(--note))",
+        level: {
+          1: "hsl(var(--level-1))",
+          2: "hsl(var(--level-2))",
+          3: "hsl(var(--level-3))",
+          4: "hsl(var(--level-4))",
+          5: "hsl(var(--level-5))",
+        },
         rule: "hsl(var(--rule))",
         ink: {
           DEFAULT: "hsl(var(--foreground))",
